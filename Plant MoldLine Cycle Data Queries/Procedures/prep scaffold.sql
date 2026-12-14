@@ -5,7 +5,7 @@ CREATE OR REPLACE PROCEDURE mlm_prep_scaffold(p_date DATE)
 LANGUAGE plpgsql
 AS $$
 BEGIN
-    DROP TABLE IF EXISTS temp_results;
+    DISCARD TEMP;
 
     CREATE TEMP TABLE temp_results AS
     WITH params AS (

@@ -78,7 +78,7 @@ BEGIN
     	    MAX("DataValue") FILTER (WHERE "TestID" = 400) AS "Maximum Calculated Mold Line Speed",
     		MAX("SP") AS "Setpoint?"
     	FROM public."Amass_ProcessVariable_CS_Master"
-    	WHERE "ProcessID" = 4 AND ("ProcessPLCLastDateTime" - INTERVAL '3 hours')::date = '2026-11-12'
+    	WHERE "ProcessID" = 4 AND ("ProcessPLCLastDateTime" - INTERVAL '3 hours')::date = p_date
     	GROUP BY "ProcessPLCLastDateTime"
     ),
     DMMOrderedData AS (
