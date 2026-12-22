@@ -1,0 +1,5551 @@
+{
+    "processes": [
+        {
+            "ProcessID": 1,
+            "ProcessIDDesc": "Mold Conveyor",
+            "Tests": [
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Mold car number at Sand adder"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Mold ID at Sand Adder"
+                },
+                {
+                    "TestID": 83,
+                    "TestIDDesc": "Moldcar at Separator profile"
+                },
+                {
+                    "TestID": 80,
+                    "TestIDDesc": "Difference from mold and spue height"
+                },
+                {
+                    "TestID": 81,
+                    "TestIDDesc": "Sprue cup highest measurement"
+                },
+                {
+                    "TestID": 82,
+                    "TestIDDesc": "Sprue cup Average measurement"
+                },
+                {
+                    "TestID": 84,
+                    "TestIDDesc": "Short Pour removed by panelview"
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "Processor Low Battery"
+                },
+                {
+                    "TestID": 150,
+                    "TestIDDesc": "MoldLine Speed"
+                },
+                {
+                    "TestID": 200,
+                    "TestIDDesc": "Auto Speed Setpoint"
+                },
+                {
+                    "TestID": 298,
+                    "TestIDDesc": "Moldcar number at the North Missing Wheel"
+                },
+                {
+                    "TestID": 299,
+                    "TestIDDesc": "Moldcar number at the South Missing Wheel"
+                },
+                {
+                    "TestID": 300,
+                    "TestIDDesc": "North East Wheel missing"
+                },
+                {
+                    "TestID": 301,
+                    "TestIDDesc": "North West missing wheel"
+                },
+                {
+                    "TestID": 302,
+                    "TestIDDesc": "South East missing wheel"
+                },
+                {
+                    "TestID": 303,
+                    "TestIDDesc": "South West missing wheel"
+                },
+                {
+                    "TestID": 305,
+                    "TestIDDesc": "New Missing Wheel North"
+                },
+                {
+                    "TestID": 306,
+                    "TestIDDesc": "New Missing Wheel South"
+                },
+                {
+                    "TestID": 307,
+                    "TestIDDesc": "South West Wheel Temperature"
+                },
+                {
+                    "TestID": 308,
+                    "TestIDDesc": "South East Wheel Temperature"
+                },
+                {
+                    "TestID": 309,
+                    "TestIDDesc": "North West Wheel Temperature"
+                },
+                {
+                    "TestID": 310,
+                    "TestIDDesc": "North East Wheel Temperature"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Sand added"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 2,
+            "ProcessIDDesc": "MIP",
+            "Tests": [
+                {
+                    "TestID": 50,
+                    "TestIDDesc": "Mold Car Number"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Mold Number"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "PIF ID"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "PIF Weight"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Vessel Temp"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Vessel Weight"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "PIF Backpressure Value"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "PIF Error Code"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "PIF in Use"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Choke Time"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Choke Time 2"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "MIP Vision Pour ID"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Pour Time from Curve"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "Seg 2 lbs"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Seg 3 lbs"
+                },
+                {
+                    "TestID": 17,
+                    "TestIDDesc": "Seg 3 time"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "Lbs drained after pour stopped"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Yield"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Short pour lbs"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Build up"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "Nozzel radius"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "Yield std dev of last 20 molds"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "Yield lbs average of last 20 molds"
+                },
+                {
+                    "TestID": 25,
+                    "TestIDDesc": "Lot number"
+                },
+                {
+                    "TestID": 26,
+                    "TestIDDesc": "FF rate"
+                },
+                {
+                    "TestID": 27,
+                    "TestIDDesc": "Pour time"
+                },
+                {
+                    "TestID": 28,
+                    "TestIDDesc": "FE timer max value"
+                },
+                {
+                    "TestID": 29,
+                    "TestIDDesc": "Act pour weight"
+                },
+                {
+                    "TestID": 30,
+                    "TestIDDesc": "Stopper position"
+                },
+                {
+                    "TestID": 32,
+                    "TestIDDesc": "Torque"
+                },
+                {
+                    "TestID": 33,
+                    "TestIDDesc": "Pour Timer"
+                },
+                {
+                    "TestID": 34,
+                    "TestIDDesc": "Stopper Step number"
+                },
+                {
+                    "TestID": 35,
+                    "TestIDDesc": "Preload"
+                },
+                {
+                    "TestID": 36,
+                    "TestIDDesc": "Total lbs"
+                },
+                {
+                    "TestID": 37,
+                    "TestIDDesc": "Stopper twist in auto"
+                },
+                {
+                    "TestID": 38,
+                    "TestIDDesc": "Mold Temp range ID"
+                },
+                {
+                    "TestID": 39,
+                    "TestIDDesc": "Stopper Greatest Leak Percentage"
+                },
+                {
+                    "TestID": 40,
+                    "TestIDDesc": "Stopper Rod hyd plate clamp pressure"
+                },
+                {
+                    "TestID": 41,
+                    "TestIDDesc": "Stopper rod open time"
+                },
+                {
+                    "TestID": 42,
+                    "TestIDDesc": "Auto ID Change Enabled"
+                },
+                {
+                    "TestID": 52,
+                    "TestIDDesc": "Drag Flask #"
+                },
+                {
+                    "TestID": 54,
+                    "TestIDDesc": "Drag Flask ID"
+                },
+                {
+                    "TestID": 56,
+                    "TestIDDesc": "Mold Conv line speed"
+                },
+                {
+                    "TestID": 57,
+                    "TestIDDesc": "Job Change has been accepted"
+                },
+                {
+                    "TestID": 58,
+                    "TestIDDesc": "Average Leak Rate"
+                },
+                {
+                    "TestID": 59,
+                    "TestIDDesc": "Inductor Temp setpoint"
+                },
+                {
+                    "TestID": 60,
+                    "TestIDDesc": "Pig Cylinder Position at End of Cycle"
+                },
+                {
+                    "TestID": 61,
+                    "TestIDDesc": "Cup Alignment Position"
+                },
+                {
+                    "TestID": 62,
+                    "TestIDDesc": "Error From Center X Position"
+                },
+                {
+                    "TestID": 63,
+                    "TestIDDesc": "Flask to Flask Distance"
+                },
+                {
+                    "TestID": 64,
+                    "TestIDDesc": "PIF Slope"
+                },
+                {
+                    "TestID": 65,
+                    "TestIDDesc": "PIF Inject Time"
+                },
+                {
+                    "TestID": 66,
+                    "TestIDDesc": "PIF load time"
+                },
+                {
+                    "TestID": 67,
+                    "TestIDDesc": "PIF Vent time"
+                },
+                {
+                    "TestID": 68,
+                    "TestIDDesc": "Pif Present"
+                },
+                {
+                    "TestID": 69,
+                    "TestIDDesc": "PIF greatest Diluter pressure seen"
+                },
+                {
+                    "TestID": 73,
+                    "TestIDDesc": "Forces Present in Processor"
+                },
+                {
+                    "TestID": 74,
+                    "TestIDDesc": "Forces Enabled in Processor"
+                },
+                {
+                    "TestID": 75,
+                    "TestIDDesc": "Sync Time"
+                },
+                {
+                    "TestID": 76,
+                    "TestIDDesc": "Stopper Rod Closing Torque"
+                },
+                {
+                    "TestID": 77,
+                    "TestIDDesc": "Greatest time for camera poll number update"
+                },
+                {
+                    "TestID": 78,
+                    "TestIDDesc": "Pre PIF Enabled"
+                },
+                {
+                    "TestID": 88,
+                    "TestIDDesc": "Degrees outside of Spec Limit"
+                },
+                {
+                    "TestID": 90,
+                    "TestIDDesc": "Pour ID and PIF ID do not match"
+                },
+                {
+                    "TestID": 91,
+                    "TestIDDesc": "Mold Car at Pre PIF 5002"
+                },
+                {
+                    "TestID": 92,
+                    "TestIDDesc": "Mold ID At the Pre PIF"
+                },
+                {
+                    "TestID": 93,
+                    "TestIDDesc": "Pre PIF grams weighed up"
+                },
+                {
+                    "TestID": 94,
+                    "TestIDDesc": "New Thermocouple in vessel"
+                },
+                {
+                    "TestID": 95,
+                    "TestIDDesc": "Sprue Cup Height Max"
+                },
+                {
+                    "TestID": 96,
+                    "TestIDDesc": "Cycle count after ID change detected"
+                },
+                {
+                    "TestID": 97,
+                    "TestIDDesc": "PrePIF in Mold tracking mode"
+                },
+                {
+                    "TestID": 98,
+                    "TestIDDesc": "PrePIF in run by pushbutton mode"
+                },
+                {
+                    "TestID": 100,
+                    "TestIDDesc": "Yield average for data alert"
+                },
+                {
+                    "TestID": 101,
+                    "TestIDDesc": "PIF weigh valve empty time"
+                },
+                {
+                    "TestID": 103,
+                    "TestIDDesc": "ID change coming in 10 molds"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "TRUE"
+        },
+        {
+            "ProcessID": 3,
+            "ProcessIDDesc": "Cope Closer",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Pattern ID"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Slow Closer mode enable"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Roller Bar Extended in Degrees"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Roller Bars Retracted in Degrees"
+                },
+                {
+                    "TestID": 50,
+                    "TestIDDesc": "Mold Car Number"
+                },
+                {
+                    "TestID": 398,
+                    "TestIDDesc": "South Cope On Drag Distance"
+                },
+                {
+                    "TestID": 399,
+                    "TestIDDesc": "North Cope On Drag Distance"
+                },
+                {
+                    "TestID": 400,
+                    "TestIDDesc": "Maximum calculated mold line speed"
+                },
+                {
+                    "TestID": 401,
+                    "TestIDDesc": "Waiting for Moldline"
+                },
+                {
+                    "TestID": 404,
+                    "TestIDDesc": "Waiting for a mold"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "TRUE"
+        },
+        {
+            "ProcessID": 4,
+            "ProcessIDDesc": "Drag Mold Machine",
+            "Tests": [
+                {
+                    "TestID": 50,
+                    "TestIDDesc": "Mold Car Number"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Mold Number"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "PIF ID"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "PIF Weight"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Vessel Temp"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Vessel Weight"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "PIF Backpressure Value"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "PIF Error Code"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "PIF in Use"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Choke Time"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Choke Time 2"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "MIP Vision Pour ID"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Pour Time from Curve"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "Seg 2 lbs"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Seg 3 lbs"
+                },
+                {
+                    "TestID": 17,
+                    "TestIDDesc": "Seg 3 time"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "Lbs drained after pour stopped"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Yield"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Short pour lbs"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Build up"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "Nozzel radius"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "Yield std dev of last 20 molds"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "Yield lbs average of last 20 molds"
+                },
+                {
+                    "TestID": 25,
+                    "TestIDDesc": "Lot number"
+                },
+                {
+                    "TestID": 26,
+                    "TestIDDesc": "FF rate"
+                },
+                {
+                    "TestID": 27,
+                    "TestIDDesc": "Pour time"
+                },
+                {
+                    "TestID": 28,
+                    "TestIDDesc": "FE timer max value"
+                },
+                {
+                    "TestID": 29,
+                    "TestIDDesc": "Act pour weight"
+                },
+                {
+                    "TestID": 30,
+                    "TestIDDesc": "Stopper position"
+                },
+                {
+                    "TestID": 32,
+                    "TestIDDesc": "Torque"
+                },
+                {
+                    "TestID": 33,
+                    "TestIDDesc": "Pour Timer"
+                },
+                {
+                    "TestID": 34,
+                    "TestIDDesc": "Stopper Step number"
+                },
+                {
+                    "TestID": 35,
+                    "TestIDDesc": "Preload"
+                },
+                {
+                    "TestID": 36,
+                    "TestIDDesc": "Total lbs"
+                },
+                {
+                    "TestID": 37,
+                    "TestIDDesc": "Stopper twist in auto"
+                },
+                {
+                    "TestID": 38,
+                    "TestIDDesc": "Mold Temp range ID"
+                },
+                {
+                    "TestID": 39,
+                    "TestIDDesc": "Stopper Greatest Leak Percentage"
+                },
+                {
+                    "TestID": 40,
+                    "TestIDDesc": "Stopper Rod hyd plate clamp pressure"
+                },
+                {
+                    "TestID": 41,
+                    "TestIDDesc": "Stopper rod open time"
+                },
+                {
+                    "TestID": 42,
+                    "TestIDDesc": "Auto ID Change Enabled"
+                },
+                {
+                    "TestID": 52,
+                    "TestIDDesc": "Drag Flask #"
+                },
+                {
+                    "TestID": 54,
+                    "TestIDDesc": "Drag Flask ID"
+                },
+                {
+                    "TestID": 56,
+                    "TestIDDesc": "Mold Conv line speed"
+                },
+                {
+                    "TestID": 57,
+                    "TestIDDesc": "Job Change has been accepted"
+                },
+                {
+                    "TestID": 58,
+                    "TestIDDesc": "Average Leak Rate"
+                },
+                {
+                    "TestID": 59,
+                    "TestIDDesc": "Inductor Temp setpoint"
+                },
+                {
+                    "TestID": 60,
+                    "TestIDDesc": "Pig Cylinder Position at End of Cycle"
+                },
+                {
+                    "TestID": 61,
+                    "TestIDDesc": "Cup Alignment Position"
+                },
+                {
+                    "TestID": 62,
+                    "TestIDDesc": "Error From Center X Position"
+                },
+                {
+                    "TestID": 63,
+                    "TestIDDesc": "Flask to Flask Distance"
+                },
+                {
+                    "TestID": 64,
+                    "TestIDDesc": "PIF Slope"
+                },
+                {
+                    "TestID": 65,
+                    "TestIDDesc": "PIF Inject Time"
+                },
+                {
+                    "TestID": 66,
+                    "TestIDDesc": "PIF load time"
+                },
+                {
+                    "TestID": 67,
+                    "TestIDDesc": "PIF Vent time"
+                },
+                {
+                    "TestID": 68,
+                    "TestIDDesc": "Pif Present"
+                },
+                {
+                    "TestID": 69,
+                    "TestIDDesc": "PIF greatest Diluter pressure seen"
+                },
+                {
+                    "TestID": 73,
+                    "TestIDDesc": "Forces Present in Processor"
+                },
+                {
+                    "TestID": 74,
+                    "TestIDDesc": "Forces Enabled in Processor"
+                },
+                {
+                    "TestID": 75,
+                    "TestIDDesc": "Sync Time"
+                },
+                {
+                    "TestID": 76,
+                    "TestIDDesc": "Stopper Rod Closing Torque"
+                },
+                {
+                    "TestID": 77,
+                    "TestIDDesc": "Greatest time for camera poll number update"
+                },
+                {
+                    "TestID": 78,
+                    "TestIDDesc": "Pre PIF Enabled"
+                },
+                {
+                    "TestID": 88,
+                    "TestIDDesc": "Degrees outside of Spec Limit"
+                },
+                {
+                    "TestID": 90,
+                    "TestIDDesc": "Pour ID and PIF ID do not match"
+                },
+                {
+                    "TestID": 91,
+                    "TestIDDesc": "Mold Car at Pre PIF 5002"
+                },
+                {
+                    "TestID": 92,
+                    "TestIDDesc": "Mold ID At the Pre PIF"
+                },
+                {
+                    "TestID": 93,
+                    "TestIDDesc": "Pre PIF grams weighed up"
+                },
+                {
+                    "TestID": 94,
+                    "TestIDDesc": "New Thermocouple in vessel"
+                },
+                {
+                    "TestID": 95,
+                    "TestIDDesc": "Sprue Cup Height Max"
+                },
+                {
+                    "TestID": 96,
+                    "TestIDDesc": "Cycle count after ID change detected"
+                },
+                {
+                    "TestID": 97,
+                    "TestIDDesc": "PrePIF in Mold tracking mode"
+                },
+                {
+                    "TestID": 98,
+                    "TestIDDesc": "PrePIF in run by pushbutton mode"
+                },
+                {
+                    "TestID": 100,
+                    "TestIDDesc": "Yield average for data alert"
+                },
+                {
+                    "TestID": 101,
+                    "TestIDDesc": "PIF weigh valve empty time"
+                },
+                {
+                    "TestID": 103,
+                    "TestIDDesc": "ID change coming in 10 molds"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "TRUE"
+        },
+        {
+            "ProcessID": 5,
+            "ProcessIDDesc": "Set On",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Pawls Sel (1 East 2 West 3 Both)"
+                },
+                {
+                    "TestID": 50,
+                    "TestIDDesc": "Mold Car Number"
+                },
+                {
+                    "TestID": 51,
+                    "TestIDDesc": "Mold Car Data Valid"
+                },
+                {
+                    "TestID": 52,
+                    "TestIDDesc": "Drag Flask #"
+                },
+                {
+                    "TestID": 53,
+                    "TestIDDesc": "Drag Flask Data valid"
+                },
+                {
+                    "TestID": 400,
+                    "TestIDDesc": "Maximum calculated mold line speed"
+                },
+                {
+                    "TestID": 533,
+                    "TestIDDesc": "Pattern ID"
+                },
+                {
+                    "TestID": 550,
+                    "TestIDDesc": "Inst. Flow"
+                },
+                {
+                    "TestID": 551,
+                    "TestIDDesc": "Air Pressure"
+                },
+                {
+                    "TestID": 552,
+                    "TestIDDesc": "Total Flow"
+                },
+                {
+                    "TestID": 553,
+                    "TestIDDesc": "Air Temperature"
+                },
+                {
+                    "TestID": 554,
+                    "TestIDDesc": "Dew Point"
+                },
+                {
+                    "TestID": 555,
+                    "TestIDDesc": "Humidity"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "TRUE"
+        },
+        {
+            "ProcessID": 7,
+            "ProcessIDDesc": "Seperator",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Pattern ID"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Clamp prox faulted"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Conveyor pulses at start"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Cooling Time ON Line"
+                },
+                {
+                    "TestID": 40,
+                    "TestIDDesc": "Servo photo eye on before OK to extend"
+                },
+                {
+                    "TestID": 41,
+                    "TestIDDesc": "Time servo photo was on before OK to extend"
+                },
+                {
+                    "TestID": 50,
+                    "TestIDDesc": "Mold Car Number"
+                },
+                {
+                    "TestID": 52,
+                    "TestIDDesc": "Drag Flask #"
+                },
+                {
+                    "TestID": 60,
+                    "TestIDDesc": "Skipped Mold Requires Verification"
+                },
+                {
+                    "TestID": 61,
+                    "TestIDDesc": "Skipped mold was verified"
+                },
+                {
+                    "TestID": 73,
+                    "TestIDDesc": "Forces Present in Processor"
+                },
+                {
+                    "TestID": 74,
+                    "TestIDDesc": "Forces Enabled in Processor"
+                },
+                {
+                    "TestID": 75,
+                    "TestIDDesc": "Stop tag installed"
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "Processor Low Battery"
+                },
+                {
+                    "TestID": 150,
+                    "TestIDDesc": "Mold car number at the Separator profile"
+                },
+                {
+                    "TestID": 151,
+                    "TestIDDesc": "MIP in Manual, lab verification required"
+                },
+                {
+                    "TestID": 152,
+                    "TestIDDesc": "MIP in manual, Lab has verified the mold"
+                },
+                {
+                    "TestID": 200,
+                    "TestIDDesc": "SE UnClamp Safety Pre Centering"
+                },
+                {
+                    "TestID": 201,
+                    "TestIDDesc": "SW UnClamp Safety Pre Centering"
+                },
+                {
+                    "TestID": 203,
+                    "TestIDDesc": ""
+                },
+                {
+                    "TestID": 205,
+                    "TestIDDesc": "SE Unclamp Safety New"
+                },
+                {
+                    "TestID": 206,
+                    "TestIDDesc": "SW Unclamp Safety New"
+                },
+                {
+                    "TestID": 211,
+                    "TestIDDesc": "NW Clamp Safety"
+                },
+                {
+                    "TestID": 215,
+                    "TestIDDesc": "Safety Unclamp sensors enabled"
+                },
+                {
+                    "TestID": 400,
+                    "TestIDDesc": "Maximum calculated mold line speed"
+                },
+                {
+                    "TestID": 500,
+                    "TestIDDesc": "Control Panel temp"
+                },
+                {
+                    "TestID": 600,
+                    "TestIDDesc": "Separator cycle start laser old v new trigger time"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "TRUE"
+        },
+        {
+            "ProcessID": 8,
+            "ProcessIDDesc": "Sand Adder 1",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Pattern ID"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Sand Error"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Added Required Sand"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Less Than 7 Tons"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Sand Weight"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Open Timer Preset"
+                },
+                {
+                    "TestID": 50,
+                    "TestIDDesc": "Mold Car Number"
+                },
+                {
+                    "TestID": 76,
+                    "TestIDDesc": "Vibratory Feeder Fast Speed"
+                },
+                {
+                    "TestID": 77,
+                    "TestIDDesc": "Vibratory Feeder Slow Speed"
+                },
+                {
+                    "TestID": 78,
+                    "TestIDDesc": "mold poured ID"
+                },
+                {
+                    "TestID": 79,
+                    "TestIDDesc": "Short Pour Flag"
+                },
+                {
+                    "TestID": 80,
+                    "TestIDDesc": "Difference from mold and spue height"
+                },
+                {
+                    "TestID": 81,
+                    "TestIDDesc": "Sprue cup highest measurement"
+                },
+                {
+                    "TestID": 82,
+                    "TestIDDesc": "Sprue cup Average measurement"
+                },
+                {
+                    "TestID": 150,
+                    "TestIDDesc": "Mold Car Number(Step Number)"
+                },
+                {
+                    "TestID": 178,
+                    "TestIDDesc": "Mold poured ID(Step Number)"
+                },
+                {
+                    "TestID": 179,
+                    "TestIDDesc": "Short pour flag(Step number)"
+                },
+                {
+                    "TestID": 180,
+                    "TestIDDesc": "Difference Flask to Sprue cup(Step number)"
+                },
+                {
+                    "TestID": 182,
+                    "TestIDDesc": "Sprue cup height(Step number)"
+                },
+                {
+                    "TestID": 190,
+                    "TestIDDesc": "Flask height(Step number)"
+                },
+                {
+                    "TestID": 200,
+                    "TestIDDesc": "Short pour detector fault number"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "TRUE"
+        },
+        {
+            "ProcessID": 9,
+            "ProcessIDDesc": "Cope Mold Machine",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Pattern ID"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Squeeze pressure"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Head position at pressure"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Stop Rapp by (1 time 2 head position 3 pressure)"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Rapp Stop Timer"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Rapp Pressure Setpoint"
+                },
+                {
+                    "TestID": 73,
+                    "TestIDDesc": "Forces Present in Processor"
+                },
+                {
+                    "TestID": 74,
+                    "TestIDDesc": "Forces Enabled in Processor"
+                },
+                {
+                    "TestID": 80,
+                    "TestIDDesc": "Case Drain GPM"
+                },
+                {
+                    "TestID": 81,
+                    "TestIDDesc": "Hydraulic oil temp deg F"
+                },
+                {
+                    "TestID": 86,
+                    "TestIDDesc": "Lowest Position seen during the squeeze"
+                },
+                {
+                    "TestID": 90,
+                    "TestIDDesc": "Hydraulic Unit Fluid Level"
+                },
+                {
+                    "TestID": 91,
+                    "TestIDDesc": "Hydraulic Unit Temperature"
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "Processor Low Battery"
+                },
+                {
+                    "TestID": 200,
+                    "TestIDDesc": "GP 1 Largest High press squeeze pilot"
+                },
+                {
+                    "TestID": 201,
+                    "TestIDDesc": "GP 2 Largest Regen Pilot pressure"
+                },
+                {
+                    "TestID": 202,
+                    "TestIDDesc": "GP 3 Largest Squeeze pressure"
+                },
+                {
+                    "TestID": 210,
+                    "TestIDDesc": "Largest Inner peen feet pressure in Psi"
+                },
+                {
+                    "TestID": 211,
+                    "TestIDDesc": "Largest Outer peen feet pressure in Psi"
+                },
+                {
+                    "TestID": 250,
+                    "TestIDDesc": "Squeeze pressure Old transducer"
+                },
+                {
+                    "TestID": 251,
+                    "TestIDDesc": "Using GP3 for Squeeze pressure"
+                },
+                {
+                    "TestID": 252,
+                    "TestIDDesc": "Head Position when Squeeze Pressure Achieved"
+                },
+                {
+                    "TestID": 253,
+                    "TestIDDesc": "Max Head Position Seen during Cycle"
+                },
+                {
+                    "TestID": 400,
+                    "TestIDDesc": "Maximum calculated mold line speed"
+                },
+                {
+                    "TestID": 450,
+                    "TestIDDesc": "New mold ID detected"
+                },
+                {
+                    "TestID": 451,
+                    "TestIDDesc": "New Mold IDs moldcar number"
+                },
+                {
+                    "TestID": 452,
+                    "TestIDDesc": "New Mold ID entered at cope mold"
+                },
+                {
+                    "TestID": 455,
+                    "TestIDDesc": "ID Mismatch system on"
+                },
+                {
+                    "TestID": 553,
+                    "TestIDDesc": "Air Temperature"
+                },
+                {
+                    "TestID": 555,
+                    "TestIDDesc": "Humidity"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 12,
+            "ProcessIDDesc": "Sprue Drill",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Max Vibration seen while drilling"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Max Vibration seen while in up position"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Drill down position"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Sprue Drill ID"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "X position"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Z position"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 15,
+            "ProcessIDDesc": "East Muller",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Muller Motor Amps"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Batch count"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Muller Bias"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Bond Weight"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Conductivity"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Compactibility"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Compactibilty Deviation"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Green Strength"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Water Added"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Sand temp"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Sand Weight"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Sand over the setpoint"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Compensated Sand Setpoint"
+                },
+                {
+                    "TestID": 17,
+                    "TestIDDesc": "Bond height in bin"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "Pounds of Bond In Bin"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Bond Bypass Enabled"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Water addition time"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Water valve stopped on time(Flow meter failed)"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "Plate feeder on time"
+                },
+                {
+                    "TestID": 100,
+                    "TestIDDesc": "Drag Mold ID"
+                },
+                {
+                    "TestID": 101,
+                    "TestIDDesc": "Bond air slide conveyor blower motor ran"
+                },
+                {
+                    "TestID": 102,
+                    "TestIDDesc": "Time since last bond transport cycle"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 16,
+            "ProcessIDDesc": "West Muller",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Muller Motor Amps"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Batch count"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Muller Bias"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Bond Weight"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Conductivity"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Compactibility"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Compactibilty Deviation"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Green Strength"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Water Added"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Sand temp"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Sand Weight"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Bond Bypass Enabled"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Water addition time"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Water valve stopped on time(Flow meter failed)"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "Plate feeder on time"
+                },
+                {
+                    "TestID": 100,
+                    "TestIDDesc": "Drag Mold ID"
+                },
+                {
+                    "TestID": 101,
+                    "TestIDDesc": "Bond air slide conveyor blower motor ran"
+                },
+                {
+                    "TestID": 102,
+                    "TestIDDesc": "Time since last bond transport cycle"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 28,
+            "ProcessIDDesc": "Premixer",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Mixer Load %"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Bond screw mode"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Total Macawber cycles today"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Total bond today"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Chute to premixer Lower prox status"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Chute to premixer upper prox status"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Return sand belt running"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Premixer in auto"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Return sand surge hopper at High/High probe"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Return Sand surge hopper at high level"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Return sand surge hopper at low level"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Premixer incoming sand temp"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "Premixer return sand belt flow detected"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Water flow in GPM"
+                },
+                {
+                    "TestID": 17,
+                    "TestIDDesc": "Sand Conductivity"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "Moisture"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Mixer motor amps calculated"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Bond added in last 2 minutes"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Sand bin height from the top"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "Return sand belt conveyor in jog mode"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "Surge Hopper bin level depth in inches"
+                },
+                {
+                    "TestID": 30,
+                    "TestIDDesc": "New Radar surge hopper bin level"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 29,
+            "ProcessIDDesc": "Pickoff",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Pattern ID"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Maximum Mold line position seen (Encoder)"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Mold line position for last flask to flask overtravel "
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Mold line position for not up in time fault"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Mold line position for not down in time fault"
+                },
+                {
+                    "TestID": 50,
+                    "TestIDDesc": "Mold Car Number"
+                },
+                {
+                    "TestID": 56,
+                    "TestIDDesc": "Mold Conv line speed"
+                },
+                {
+                    "TestID": 73,
+                    "TestIDDesc": "Forces Present in Processor"
+                },
+                {
+                    "TestID": 74,
+                    "TestIDDesc": "Forces Enabled in Processor"
+                },
+                {
+                    "TestID": 81,
+                    "TestIDDesc": "Hydraulic oil temp deg F"
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "Processor Low Battery"
+                },
+                {
+                    "TestID": 112,
+                    "TestIDDesc": "Pallet Brush Motor Amps"
+                },
+                {
+                    "TestID": 113,
+                    "TestIDDesc": "Pallet Brush Motor Max Amps Seen"
+                },
+                {
+                    "TestID": 114,
+                    "TestIDDesc": "Pickoff Lift North Max Valve Output Up Direction"
+                },
+                {
+                    "TestID": 115,
+                    "TestIDDesc": "Pickoff Lift North Min Valve Output Down Direction"
+                },
+                {
+                    "TestID": 116,
+                    "TestIDDesc": "Pickoff Lift South Max Valve Output Up Direction"
+                },
+                {
+                    "TestID": 117,
+                    "TestIDDesc": "Pickoff Lift South Min Valve Output Down Direction"
+                },
+                {
+                    "TestID": 118,
+                    "TestIDDesc": "Rollerbars North Max Valve Output Up Direction"
+                },
+                {
+                    "TestID": 119,
+                    "TestIDDesc": "Rollerbars North Min Valve Output Down Direction"
+                },
+                {
+                    "TestID": 120,
+                    "TestIDDesc": "Rollerbars South Max Valve Output Up Direction"
+                },
+                {
+                    "TestID": 121,
+                    "TestIDDesc": "Rollerbars South Min Valve Output Down Direction"
+                },
+                {
+                    "TestID": 122,
+                    "TestIDDesc": "TEST122"
+                },
+                {
+                    "TestID": 123,
+                    "TestIDDesc": "TEST123"
+                },
+                {
+                    "TestID": 124,
+                    "TestIDDesc": "TEST124"
+                },
+                {
+                    "TestID": 125,
+                    "TestIDDesc": "TEST125"
+                },
+                {
+                    "TestID": 126,
+                    "TestIDDesc": "TEST126"
+                },
+                {
+                    "TestID": 127,
+                    "TestIDDesc": "TEST127"
+                },
+                {
+                    "TestID": 128,
+                    "TestIDDesc": "TEST128"
+                },
+                {
+                    "TestID": 129,
+                    "TestIDDesc": "TEST129"
+                },
+                {
+                    "TestID": 130,
+                    "TestIDDesc": "Pickoff Lift Position Difference Up"
+                },
+                {
+                    "TestID": 131,
+                    "TestIDDesc": "Pickoff Lift Position Difference Down"
+                },
+                {
+                    "TestID": 132,
+                    "TestIDDesc": "Pickoff Lift North Max Spool Position Up Direction"
+                },
+                {
+                    "TestID": 133,
+                    "TestIDDesc": "Pickoff Lift North Max Spool Position Down Direction"
+                },
+                {
+                    "TestID": 134,
+                    "TestIDDesc": "Pickoff Lift South Max Spool Position Up Direction"
+                },
+                {
+                    "TestID": 135,
+                    "TestIDDesc": "Pickoff Lift South Max Spool Position Down Direction"
+                },
+                {
+                    "TestID": 140,
+                    "TestIDDesc": "Differential North Position at Error Down direction"
+                },
+                {
+                    "TestID": 141,
+                    "TestIDDesc": "Differential South position at Error Down Direction"
+                },
+                {
+                    "TestID": 150,
+                    "TestIDDesc": "Dumper flip mode enabled"
+                },
+                {
+                    "TestID": 200,
+                    "TestIDDesc": "Conveyor Section 1A Max Current seen"
+                },
+                {
+                    "TestID": 201,
+                    "TestIDDesc": "Conveyor Section 1B Max Current seen"
+                },
+                {
+                    "TestID": 202,
+                    "TestIDDesc": "Conveyor Section 2 Max Current seen"
+                },
+                {
+                    "TestID": 203,
+                    "TestIDDesc": "Conveyor Section Punchout Max Current seen"
+                },
+                {
+                    "TestID": 400,
+                    "TestIDDesc": "Maximum calculated mold line speed"
+                },
+                {
+                    "TestID": 500,
+                    "TestIDDesc": "Punchout Prox status (1-Both good 2-North bad 3-South bad)"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "TRUE"
+        },
+        {
+            "ProcessID": 32,
+            "ProcessIDDesc": "Blast 2",
+            "Tests": [
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Cycle Number"
+                },
+                {
+                    "TestID": 200,
+                    "TestIDDesc": "Slinger on hour meter"
+                },
+                {
+                    "TestID": 201,
+                    "TestIDDesc": "Max Amps seen motor 1"
+                },
+                {
+                    "TestID": 202,
+                    "TestIDDesc": "Max Amps seen motor 2"
+                },
+                {
+                    "TestID": 203,
+                    "TestIDDesc": "Blast timer preset"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 33,
+            "ProcessIDDesc": "Blast 3",
+            "Tests": [
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Cycle Number"
+                },
+                {
+                    "TestID": 200,
+                    "TestIDDesc": "Slinger on hour meter"
+                },
+                {
+                    "TestID": 201,
+                    "TestIDDesc": "Max Amps seen motor 1"
+                },
+                {
+                    "TestID": 202,
+                    "TestIDDesc": "Max Amps seen motor 2"
+                },
+                {
+                    "TestID": 203,
+                    "TestIDDesc": "Blast timer preset"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 34,
+            "ProcessIDDesc": "Blast 4",
+            "Tests": [
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Cycle Number"
+                },
+                {
+                    "TestID": 200,
+                    "TestIDDesc": "Slinger on hour meter"
+                },
+                {
+                    "TestID": 201,
+                    "TestIDDesc": "Max Amps seen motor 1"
+                },
+                {
+                    "TestID": 202,
+                    "TestIDDesc": "Max Amps seen motor 2"
+                },
+                {
+                    "TestID": 203,
+                    "TestIDDesc": "Blast timer preset"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 36,
+            "ProcessIDDesc": "Cell 3",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Hold Down Tonnage"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Eject Tonnage"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Cycle Count"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Robot Enabled"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "LH part Good"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "RH part Good"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "North UVT test bar passed"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "South UVT test bar passed"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Auto UVT test complete"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Ram position at 20Ton Force"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Tank job enable"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "LH Part Bypass"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "RH Part Bypass"
+                },
+                {
+                    "TestID": 61,
+                    "TestIDDesc": "2 Hour Reject Percent"
+                },
+                {
+                    "TestID": 80,
+                    "TestIDDesc": "Hydraulic Tank Temp"
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "Processor Low Battery"
+                },
+                {
+                    "TestID": 152,
+                    "TestIDDesc": "Robot Overall Cycle Time"
+                },
+                {
+                    "TestID": 300,
+                    "TestIDDesc": "Laser Test Stand LH Pass"
+                },
+                {
+                    "TestID": 301,
+                    "TestIDDesc": "Laser Test Stand RH Pass"
+                },
+                {
+                    "TestID": 302,
+                    "TestIDDesc": "Laser Stand LH Failed"
+                },
+                {
+                    "TestID": 303,
+                    "TestIDDesc": "Laser Test Stand RH failed"
+                },
+                {
+                    "TestID": 400,
+                    "TestIDDesc": "RH Upper Left Boss Laser Measurment"
+                },
+                {
+                    "TestID": 401,
+                    "TestIDDesc": "RH Upper Right Boss Laser Measurment"
+                },
+                {
+                    "TestID": 402,
+                    "TestIDDesc": "RH Lower Left Boss Laser Measurment"
+                },
+                {
+                    "TestID": 403,
+                    "TestIDDesc": "RH Lower Right  Boss Laser Measurment"
+                },
+                {
+                    "TestID": 404,
+                    "TestIDDesc": "LH Upper Left Boss Laser Measurment"
+                },
+                {
+                    "TestID": 405,
+                    "TestIDDesc": "LH Upper Right Boss Laser Measurment"
+                },
+                {
+                    "TestID": 406,
+                    "TestIDDesc": "LH Lower Left Boss Laser Measurment"
+                },
+                {
+                    "TestID": 407,
+                    "TestIDDesc": "LH Lower Right  Boss Laser Measurment"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                },
+                {
+                    "TestID": 650,
+                    "TestIDDesc": "UVT Tank Temp"
+                },
+                {
+                    "TestID": 651,
+                    "TestIDDesc": "UVT Tank Concentration"
+                },
+                {
+                    "TestID": 652,
+                    "TestIDDesc": "Ut-1 Station 1 Velocity"
+                },
+                {
+                    "TestID": 653,
+                    "TestIDDesc": "UT-1 Station 1 Thickness"
+                },
+                {
+                    "TestID": 654,
+                    "TestIDDesc": "UT-1 Station 2 Velocity"
+                },
+                {
+                    "TestID": 655,
+                    "TestIDDesc": "UT-1 Station 2 Thickness"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 37,
+            "ProcessIDDesc": "Cell 4",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Hold Down Tonnage"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Eject Tonnage"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Cycle Count"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Robot Enabled"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "LH part Good"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "RH part Good"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "North UVT test bar passed"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "South UVT test bar passed"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Auto UVT test complete"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Ram position at 20Ton Force"
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "Processor Low Battery"
+                },
+                {
+                    "TestID": 152,
+                    "TestIDDesc": "Robot Overall Cycle Time"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                },
+                {
+                    "TestID": 649,
+                    "TestIDDesc": "UVT Tank Level"
+                },
+                {
+                    "TestID": 652,
+                    "TestIDDesc": "Ut-1 Station 1 Velocity"
+                },
+                {
+                    "TestID": 653,
+                    "TestIDDesc": "UT-1 Station 1 Thickness"
+                },
+                {
+                    "TestID": 654,
+                    "TestIDDesc": "UT-1 Station 2 Velocity"
+                },
+                {
+                    "TestID": 655,
+                    "TestIDDesc": "UT-1 Station 2 Thickness"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 38,
+            "ProcessIDDesc": "Cell 5",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Hold Down Tonnage"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Eject Tonnage"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Cycle Count"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Robot Enabled"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "LH part Good"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "RH part Good"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "North UVT test bar passed"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "South UVT test bar passed"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Ram position at 20Ton Force"
+                },
+                {
+                    "TestID": 80,
+                    "TestIDDesc": "Hydraulic Tank Temp"
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "Processor Low Battery"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                },
+                {
+                    "TestID": 649,
+                    "TestIDDesc": "UVT Tank Level"
+                },
+                {
+                    "TestID": 650,
+                    "TestIDDesc": "UVT Tank Temp"
+                },
+                {
+                    "TestID": 652,
+                    "TestIDDesc": "Ut-1 Station 1 Velocity"
+                },
+                {
+                    "TestID": 653,
+                    "TestIDDesc": "UT-1 Station 1 Thickness"
+                },
+                {
+                    "TestID": 654,
+                    "TestIDDesc": "UT-1 Station 2 Velocity"
+                },
+                {
+                    "TestID": 655,
+                    "TestIDDesc": "UT-1 Station 2 Thickness"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 39,
+            "ProcessIDDesc": "Cell 6",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Hold Down Tonnage"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Eject Tonnage"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Cycle Count"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Robot Enabled"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "LH part Good"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "RH part Good"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "North UVT test bar passed"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "South UVT test bar passed"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "LLH Part Good"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "RRH part Good"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Ram position at 20Ton Force"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "Ram 20 Ton Average"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Misloaded Part"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Tank job enable"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Four on job"
+                },
+                {
+                    "TestID": 61,
+                    "TestIDDesc": "2 Hour Reject Percent"
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "Processor Low Battery"
+                },
+                {
+                    "TestID": 152,
+                    "TestIDDesc": "Robot Overall Cycle Time"
+                },
+                {
+                    "TestID": 400,
+                    "TestIDDesc": "_3D_Scanner_X"
+                },
+                {
+                    "TestID": 401,
+                    "TestIDDesc": "_3D_Scanner_Y"
+                },
+                {
+                    "TestID": 402,
+                    "TestIDDesc": "_3D_Scanner_Z"
+                },
+                {
+                    "TestID": 403,
+                    "TestIDDesc": "Press_Frame_X"
+                },
+                {
+                    "TestID": 404,
+                    "TestIDDesc": "Press_Frame_Y"
+                },
+                {
+                    "TestID": 405,
+                    "TestIDDesc": "Press_Frame_Z"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                },
+                {
+                    "TestID": 640,
+                    "TestIDDesc": "Water Added This Cycle"
+                },
+                {
+                    "TestID": 650,
+                    "TestIDDesc": "UVT Tank Temp"
+                },
+                {
+                    "TestID": 651,
+                    "TestIDDesc": "UVT Tank Concentration"
+                },
+                {
+                    "TestID": 652,
+                    "TestIDDesc": "Ut-1 Station 1 Velocity"
+                },
+                {
+                    "TestID": 653,
+                    "TestIDDesc": "UT-1 Station 1 Thickness"
+                },
+                {
+                    "TestID": 654,
+                    "TestIDDesc": "UT-1 Station 2 Velocity"
+                },
+                {
+                    "TestID": 655,
+                    "TestIDDesc": "UT-1 Station 2 Thickness"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 40,
+            "ProcessIDDesc": "SPO Ladle Addition",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Ladle Weight"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Mag Addition"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Silicon Addition"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Cover Steel Addition"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Nodulant Addition"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Moly Addition"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Copper Addition"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Chills Comp. SP"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Carbon Comp. SP"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Asea in use"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "MIP job ID"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Splashings Comp. SP"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Manganese Addition"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "Ladle Fill Time"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Ladle Color"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "Splashings Addition"
+                },
+                {
+                    "TestID": 28,
+                    "TestIDDesc": "Scale Calibrated"
+                },
+                {
+                    "TestID": 29,
+                    "TestIDDesc": "Last_Asea_Spout_Temp"
+                },
+                {
+                    "TestID": 30,
+                    "TestIDDesc": "Rock Test Failed"
+                },
+                {
+                    "TestID": 31,
+                    "TestIDDesc": "Rock Forward Time"
+                },
+                {
+                    "TestID": 32,
+                    "TestIDDesc": "Rock Back Time"
+                },
+                {
+                    "TestID": 33,
+                    "TestIDDesc": "Rock 1 Status"
+                },
+                {
+                    "TestID": 34,
+                    "TestIDDesc": "Rock 2 Status"
+                },
+                {
+                    "TestID": 35,
+                    "TestIDDesc": "Rock Test Completed"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 41,
+            "ProcessIDDesc": "Cell 7",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Hold Down Tonnage"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Eject Tonnage"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Cycle Count"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Robot Enabled"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "LH part Good"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "RH part Good"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "Ram 20 Ton Average"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Misloaded Part"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "Tonnage to Trim"
+                },
+                {
+                    "TestID": 80,
+                    "TestIDDesc": "Hydraulic Tank Temp"
+                },
+                {
+                    "TestID": 82,
+                    "TestIDDesc": "Hydraulic Pump pressure"
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "Processor Low Battery"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 45,
+            "ProcessIDDesc": "Rotary Trim Cell 1",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Pattern ID"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Cycle Count"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Station 1 Port A greatest PSI during Trim"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "Index Position at cycle start"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Index Position at Cycle End"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 50,
+            "ProcessIDDesc": "Charge System",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Feeder #1 (Steel 1 Borings)"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Feeder #2 (Steel 2 Oil Filters)"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Feeder #3 (Steel 3 Alloy Free)"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Feeder #4 (Sprue 1 Pigs)"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Feeder #5 (Sprue 2 Cu or Moly)"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Feeder #6 (Sprue 3 D4512)"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Metallics tare weight"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Metallics total weight"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Feeder #7 (Alloy 1)"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Feeder #8 (Alloy 2)"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Feeder #9 (Alloy 3)"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Feeder #10 (Alloy 4)"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Feeder #11 (Alloy 5)"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Alloy tare weight"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "Alloy Total Weight"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "South Coke Feeder"
+                },
+                {
+                    "TestID": 17,
+                    "TestIDDesc": "Stone Feeder"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "North Coke Feeder"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Non Metallics tare weight"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Non Metallics total weight"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Feeder #1 Comp Setpoint"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "Feeder #2 Comp Setpoint"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "Feeder #3 Comp Setpoint"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "Feeder #4 Comp Setpoint"
+                },
+                {
+                    "TestID": 25,
+                    "TestIDDesc": "Feeder #5 Comp Setpoint"
+                },
+                {
+                    "TestID": 26,
+                    "TestIDDesc": "Feeder #6 Comp Setpoint"
+                },
+                {
+                    "TestID": 27,
+                    "TestIDDesc": "Feeder #7 Comp Setpoint"
+                },
+                {
+                    "TestID": 28,
+                    "TestIDDesc": "Feeder #8 Comp Setpoint"
+                },
+                {
+                    "TestID": 29,
+                    "TestIDDesc": "Feeder #9 Comp Setpoint"
+                },
+                {
+                    "TestID": 30,
+                    "TestIDDesc": "Feeder #10 Comp Setpoint"
+                },
+                {
+                    "TestID": 31,
+                    "TestIDDesc": "Feeder #11 Comp Setpoint"
+                },
+                {
+                    "TestID": 32,
+                    "TestIDDesc": "South Coke Comp Setpoint"
+                },
+                {
+                    "TestID": 33,
+                    "TestIDDesc": "Stone Comp Setpoint"
+                },
+                {
+                    "TestID": 34,
+                    "TestIDDesc": "North Coke Comp Setpoint"
+                },
+                {
+                    "TestID": 35,
+                    "TestIDDesc": ""
+                },
+                {
+                    "TestID": 36,
+                    "TestIDDesc": ""
+                },
+                {
+                    "TestID": 37,
+                    "TestIDDesc": "Coke Bump"
+                },
+                {
+                    "TestID": 38,
+                    "TestIDDesc": "Storage Feeder empty time"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 51,
+            "ProcessIDDesc": "Asea Circulating water",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Return header pressure"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Return header low flow"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Return header temp"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Pump running"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Supply header temp"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Bag filter diff. pressure"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Emergency Water On"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Return manifold flow rate (0-500 GPM)"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Asea E-water manual valve #1 open"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Asea E-water manual valve #2 open"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Asea E-water manual valve #3 open"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Asea E-water manual valve #4 open"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Asea E-water elec supply valve open"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Asea E-water elec supply valve closed"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "Asea E-water elec supply bypass valve closed"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Asea cooling water South circ pump suction valve open"
+                },
+                {
+                    "TestID": 17,
+                    "TestIDDesc": "Asea cooling water North circ pump suction valve open"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "Aseea E-water elec drain valve bypass closed"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Asea E-water electric drain supply valve open"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Asea e-water electric drain valve open"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Asea e-water electric drain valve closed"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "Asea cooling water south circ pump discharge valve open"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "Asea cooling water north circ pump discharge valve open"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "Asea cooling water pumps suction side isolation valve open"
+                },
+                {
+                    "TestID": 25,
+                    "TestIDDesc": "Asea cooling water pumps discharge side isolation valve open"
+                },
+                {
+                    "TestID": 26,
+                    "TestIDDesc": "Asea Circulating Pump 1 Running"
+                },
+                {
+                    "TestID": 27,
+                    "TestIDDesc": "Asea Circulating Pump 2 Running"
+                },
+                {
+                    "TestID": 28,
+                    "TestIDDesc": "Asea Circ pump bag inlet pressure"
+                },
+                {
+                    "TestID": 29,
+                    "TestIDDesc": "North Cirulating VFD Temp Farenheight"
+                },
+                {
+                    "TestID": 30,
+                    "TestIDDesc": "North Circulating VFD Frequency"
+                },
+                {
+                    "TestID": 31,
+                    "TestIDDesc": "North Circulating VFD Current"
+                },
+                {
+                    "TestID": 32,
+                    "TestIDDesc": "Emergency water pressure transducer"
+                },
+                {
+                    "TestID": 33,
+                    "TestIDDesc": "City water flow meter in gpm"
+                },
+                {
+                    "TestID": 34,
+                    "TestIDDesc": "City Water Flow Total in GPM"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 52,
+            "ProcessIDDesc": "Asea Cooling Towers",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "East tower inlet temp"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "East Tower outlet temp"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "East Tower supply pressure"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "East Tower return pressure"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "West Tower inlet temp"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "West Tower outlet temp"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "West Tower supply pressure"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "West Tower return pressure"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "East Tower fan speed"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "West Tower fan speed"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "East fan speed command"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "West fan speed command"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Tower selected for cooling 1:East 2:West 3:Both"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "East Tower spray pump running"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "West Tower spray pump running"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 53,
+            "ProcessIDDesc": "Cupola Circulating Water",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Upper shell pump running"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Upper shell pump 1 running log"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Upper shell pump 2 running"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Upper shell pump 2 running log"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Upper shell pump header at pressure"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Upper shell strainer high pressure"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Upper shell pump 1 motor current"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Upper shell pump 2 motor current"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Lower shell pump 1 running"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Lower shell pump 1 running log"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Lower shell pump 2 running"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Lower shell pump 2 running log"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Lower Shell pumps header at pressure"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Lower shell strainer high pressure"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "Lower shell pump 1 motor current"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Lower shell pump 2 motor current"
+                },
+                {
+                    "TestID": 17,
+                    "TestIDDesc": "North Tuyere pump running"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "North Tuyere pump running log"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "South Tuyere pump running"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "South Tuyere pump running log"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Tuyere pumps header at pressure"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "Tuyere strainer high pressure"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "North Tuyere motor current"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "South Tuyere motor current"
+                },
+                {
+                    "TestID": 25,
+                    "TestIDDesc": "Cupola Emergency water on"
+                },
+                {
+                    "TestID": 26,
+                    "TestIDDesc": "Cupola Emergency water at pressure"
+                },
+                {
+                    "TestID": 27,
+                    "TestIDDesc": "Lower Shell Pump in GPM, Scaled 0 -600 GPM"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 54,
+            "ProcessIDDesc": "Cupola Cooling towers",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "North Circ pump 1 running"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "North Circ pump motor Hz"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "North Circ pump 1 running log"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "North Circ pump 1 speed command"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "South circ pump 2 running"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "South Circ pump 2 motor Hz"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "South Circ pump 2 running log"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "South Circ pump 2 speed command"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "BAC Cooling towers supply pressure"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Cupola Circ pump strainer diff pressure high"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Cupola Circ pump header at pressure"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "East Cooling tower fan motor Hz"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "East Cooling tower fan running log"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "East cooling fan speed command"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "West cooling tower fan motor Hz"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "West cooling tower fan running log"
+                },
+                {
+                    "TestID": 17,
+                    "TestIDDesc": "West cooling fan speed command"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "Cool water well temp"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Cold water well level"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Warm Water well temp"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Pumps thermocouple"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "Tuyere Header Inlet Thermocouple"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "Moat Outlet Thermocouple"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "Cupola Shell Tuyere Heat Loss"
+                },
+                {
+                    "TestID": 31,
+                    "TestIDDesc": "Tuyere Header Inlet RAW"
+                },
+                {
+                    "TestID": 32,
+                    "TestIDDesc": "Moat outlet RAW"
+                },
+                {
+                    "TestID": 33,
+                    "TestIDDesc": "Tuyere 1 Temperature"
+                },
+                {
+                    "TestID": 34,
+                    "TestIDDesc": "Tuyere 2 Temperature"
+                },
+                {
+                    "TestID": 35,
+                    "TestIDDesc": "Tuyere 3 Temperature"
+                },
+                {
+                    "TestID": 36,
+                    "TestIDDesc": "Tuyere 4 Temperature"
+                },
+                {
+                    "TestID": 37,
+                    "TestIDDesc": "Tuyere 5 Temperature"
+                },
+                {
+                    "TestID": 38,
+                    "TestIDDesc": "Tuyere 6 Temperature"
+                },
+                {
+                    "TestID": 40,
+                    "TestIDDesc": "Cupola Shell heat loss"
+                },
+                {
+                    "TestID": 41,
+                    "TestIDDesc": "Tuyere heat loss"
+                },
+                {
+                    "TestID": 51,
+                    "TestIDDesc": "Tuyere 1 heat loss"
+                },
+                {
+                    "TestID": 52,
+                    "TestIDDesc": "Tuyere 2 heat loss"
+                },
+                {
+                    "TestID": 53,
+                    "TestIDDesc": "Tuyere 3 heat loss"
+                },
+                {
+                    "TestID": 54,
+                    "TestIDDesc": "Tuyere 4 heat loss"
+                },
+                {
+                    "TestID": 55,
+                    "TestIDDesc": "Tuyere 5 heat loss"
+                },
+                {
+                    "TestID": 56,
+                    "TestIDDesc": "Tuyere 6 heat loss"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 55,
+            "ProcessIDDesc": "Cupola",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Blast air flow"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Blast air hot temp"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Blast air PID out"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Blast Air flow PID PV"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Blast Air flow PID SP"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Blast air Flow FCV CMD"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Blast air Flow FCV Fbk"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Back pressure"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Blast Blower motor amps"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Exhauster Damper PID out"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Exhauster Damper PID PV"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Exhauster Damper PID SP"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Exhauster Damper Pos Cmd"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "Exhauster Damper Pos Fbk"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Exhauster Damper fan current sensor"
+                },
+                {
+                    "TestID": 17,
+                    "TestIDDesc": "O2 Inj PID out"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "O2 Inj PID PV"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "O2 Inj PID SP"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "O2 Inj Cupola Windrum Pressure"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "O2 Inj Flow"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "O2 Inj Flow Control Valve Cmd"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "O2 Inj Flow Control Valve Fbk"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "O2 Inj Supply Header Pressure"
+                },
+                {
+                    "TestID": 25,
+                    "TestIDDesc": "O2 Inj Delivery Header Pressure"
+                },
+                {
+                    "TestID": 26,
+                    "TestIDDesc": "O2 Inj Cupola Pressure"
+                },
+                {
+                    "TestID": 27,
+                    "TestIDDesc": "Recoup Fan PID Out"
+                },
+                {
+                    "TestID": 28,
+                    "TestIDDesc": "Recoup Fan PID Pv"
+                },
+                {
+                    "TestID": 29,
+                    "TestIDDesc": "Recoup Fan PID Sp"
+                },
+                {
+                    "TestID": 30,
+                    "TestIDDesc": "Recoup Fan Inlet TC"
+                },
+                {
+                    "TestID": 31,
+                    "TestIDDesc": "Spray Recoup PID Out"
+                },
+                {
+                    "TestID": 32,
+                    "TestIDDesc": "Spray Recoup PID Pv"
+                },
+                {
+                    "TestID": 33,
+                    "TestIDDesc": "Spray Recoup PID Sp"
+                },
+                {
+                    "TestID": 34,
+                    "TestIDDesc": "Spray Recoup Water Flow"
+                },
+                {
+                    "TestID": 35,
+                    "TestIDDesc": "Recoup Inlet TC1"
+                },
+                {
+                    "TestID": 36,
+                    "TestIDDesc": "Recoup Inlet TC2"
+                },
+                {
+                    "TestID": 37,
+                    "TestIDDesc": "Scrubber Sec Cooler Inlet TC"
+                },
+                {
+                    "TestID": 38,
+                    "TestIDDesc": "Combuster Lower TC1"
+                },
+                {
+                    "TestID": 39,
+                    "TestIDDesc": "Combuster Lower TC2"
+                },
+                {
+                    "TestID": 40,
+                    "TestIDDesc": "Combuster Upper TC1"
+                },
+                {
+                    "TestID": 41,
+                    "TestIDDesc": "Combuster Upper TC2"
+                },
+                {
+                    "TestID": 42,
+                    "TestIDDesc": "Crossover TC1"
+                },
+                {
+                    "TestID": 43,
+                    "TestIDDesc": "Crossover TC2"
+                },
+                {
+                    "TestID": 44,
+                    "TestIDDesc": "Scrubber Venturi Diff Pressure"
+                },
+                {
+                    "TestID": 45,
+                    "TestIDDesc": "Afterburner Temp Sp"
+                },
+                {
+                    "TestID": 46,
+                    "TestIDDesc": "Afterburner Temp Act"
+                },
+                {
+                    "TestID": 47,
+                    "TestIDDesc": "Hot Blast Temp Tuyere 3"
+                },
+                {
+                    "TestID": 48,
+                    "TestIDDesc": "Afterburner Damper Cmd 3"
+                },
+                {
+                    "TestID": 49,
+                    "TestIDDesc": "Afterburner 3 On"
+                },
+                {
+                    "TestID": 50,
+                    "TestIDDesc": "Exhauster Motor Bearing RTD1"
+                },
+                {
+                    "TestID": 51,
+                    "TestIDDesc": "Exhauster Motor Bearing RTD2"
+                },
+                {
+                    "TestID": 52,
+                    "TestIDDesc": "Exhauster Motor Winding RTD1"
+                },
+                {
+                    "TestID": 53,
+                    "TestIDDesc": "Exhauster Motor Winding RTD2"
+                },
+                {
+                    "TestID": 54,
+                    "TestIDDesc": "Exhauster Motor Winding RTD3"
+                },
+                {
+                    "TestID": 55,
+                    "TestIDDesc": "Exhauster Motor Winding RTD4"
+                },
+                {
+                    "TestID": 56,
+                    "TestIDDesc": "Exhauster Motor Winding RTD5"
+                },
+                {
+                    "TestID": 57,
+                    "TestIDDesc": "Exhauster Motor Winding RTD6"
+                },
+                {
+                    "TestID": 58,
+                    "TestIDDesc": "Lime Feeder Feedrate"
+                },
+                {
+                    "TestID": 59,
+                    "TestIDDesc": "Spar Feeder Feedrate"
+                },
+                {
+                    "TestID": 60,
+                    "TestIDDesc": "Carbon Feeder Feedrate 0-100%"
+                },
+                {
+                    "TestID": 61,
+                    "TestIDDesc": "Slagger City water on counter"
+                },
+                {
+                    "TestID": 62,
+                    "TestIDDesc": "Slagger City water on time in seconds"
+                },
+                {
+                    "TestID": 63,
+                    "TestIDDesc": "Cupola on Blast"
+                },
+                {
+                    "TestID": 64,
+                    "TestIDDesc": "Venturi Diff Pressure (0-100 IWC)"
+                },
+                {
+                    "TestID": 65,
+                    "TestIDDesc": "Venturi water flow"
+                },
+                {
+                    "TestID": 66,
+                    "TestIDDesc": "Exhauster Fan bearing #2 temp"
+                },
+                {
+                    "TestID": 67,
+                    "TestIDDesc": "Exhauster fan bearing #1 temp"
+                },
+                {
+                    "TestID": 68,
+                    "TestIDDesc": "TE-7 Secondary Quench outlet temp."
+                },
+                {
+                    "TestID": 69,
+                    "TestIDDesc": "TE-8 Venturi scrubber inlet temp."
+                },
+                {
+                    "TestID": 70,
+                    "TestIDDesc": "TE-9 Venturi Scrubber outlet temp."
+                },
+                {
+                    "TestID": 71,
+                    "TestIDDesc": "TE-10"
+                },
+                {
+                    "TestID": 72,
+                    "TestIDDesc": "TE-11"
+                },
+                {
+                    "TestID": 73,
+                    "TestIDDesc": "Demister Water Flow"
+                },
+                {
+                    "TestID": 80,
+                    "TestIDDesc": "Blast air cold flow in SCFM"
+                },
+                {
+                    "TestID": 81,
+                    "TestIDDesc": "Afterburner gas flow in SCFM"
+                },
+                {
+                    "TestID": 82,
+                    "TestIDDesc": "Afterburner gas flow Totalized"
+                },
+                {
+                    "TestID": 83,
+                    "TestIDDesc": "Afterburner 1 CMD"
+                },
+                {
+                    "TestID": 84,
+                    "TestIDDesc": "Afterburner 2 CMD"
+                },
+                {
+                    "TestID": 90,
+                    "TestIDDesc": "Combuster temp old TE2"
+                },
+                {
+                    "TestID": 100,
+                    "TestIDDesc": "Air Mixer #1 Running"
+                },
+                {
+                    "TestID": 101,
+                    "TestIDDesc": "Air Mixer #2 Running"
+                },
+                {
+                    "TestID": 102,
+                    "TestIDDesc": ""
+                },
+                {
+                    "TestID": 103,
+                    "TestIDDesc": ""
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": ""
+                },
+                {
+                    "TestID": 110,
+                    "TestIDDesc": "TC3209 GTO-NW"
+                },
+                {
+                    "TestID": 111,
+                    "TestIDDesc": "TC3212 GTO-Est"
+                },
+                {
+                    "TestID": 112,
+                    "TestIDDesc": "TC3215 GTO-SW"
+                },
+                {
+                    "TestID": 113,
+                    "TestIDDesc": "TC3219 EJ-NW"
+                },
+                {
+                    "TestID": 114,
+                    "TestIDDesc": "TC3222 EJ-Est"
+                },
+                {
+                    "TestID": 115,
+                    "TestIDDesc": "TC3225 EJ-SW"
+                },
+                {
+                    "TestID": 120,
+                    "TestIDDesc": "Cupola Height in inches"
+                },
+                {
+                    "TestID": 121,
+                    "TestIDDesc": "Equivalent Blast Rate"
+                },
+                {
+                    "TestID": 122,
+                    "TestIDDesc": "Tons Per Hour Charged"
+                },
+                {
+                    "TestID": 123,
+                    "TestIDDesc": "TPK Real Time"
+                },
+                {
+                    "TestID": 124,
+                    "TestIDDesc": "Cupola not at high level (Old)"
+                },
+                {
+                    "TestID": 125,
+                    "TestIDDesc": "Cupola level Descension rate In/Min"
+                },
+                {
+                    "TestID": 126,
+                    "TestIDDesc": "Average Tons Per Hour Charged"
+                },
+                {
+                    "TestID": 127,
+                    "TestIDDesc": "Average TPK"
+                },
+                {
+                    "TestID": 128,
+                    "TestIDDesc": "Average Cupola Descention In/Min"
+                },
+                {
+                    "TestID": 129,
+                    "TestIDDesc": "Cupola Descension rate 2 minute average"
+                },
+                {
+                    "TestID": 130,
+                    "TestIDDesc": "Cupola Descension rate 3 minute average"
+                },
+                {
+                    "TestID": 131,
+                    "TestIDDesc": "Trough Pyrometer"
+                },
+                {
+                    "TestID": 200,
+                    "TestIDDesc": "Sec. O2 inj Nitrogen pressure 36213"
+                },
+                {
+                    "TestID": 201,
+                    "TestIDDesc": "Sec O2 inj Flow Meter 36311"
+                },
+                {
+                    "TestID": 202,
+                    "TestIDDesc": "Sec O2 Inj flow control valve Cmd"
+                },
+                {
+                    "TestID": 203,
+                    "TestIDDesc": "Sec O2 Inj flow control valve Fbk"
+                },
+                {
+                    "TestID": 204,
+                    "TestIDDesc": "Sec O2 Inj Supply pressure 36211"
+                },
+                {
+                    "TestID": 205,
+                    "TestIDDesc": "Sec O2 Inj Delivery pressure 36212"
+                },
+                {
+                    "TestID": 206,
+                    "TestIDDesc": "Sec O2 Inj supply pressure ok 36214"
+                },
+                {
+                    "TestID": 207,
+                    "TestIDDesc": "Sec O2 Inj Delivery pressure switch ok 36215"
+                },
+                {
+                    "TestID": 208,
+                    "TestIDDesc": "Sec O2 Inj system enabled"
+                },
+                {
+                    "TestID": 209,
+                    "TestIDDesc": "Sec O2 Keyence flow meter"
+                },
+                {
+                    "TestID": 210,
+                    "TestIDDesc": "O2 Total Flow"
+                },
+                {
+                    "TestID": 211,
+                    "TestIDDesc": "Sec O2 inj skid temp"
+                },
+                {
+                    "TestID": 212,
+                    "TestIDDesc": "Sec O2 inj IO block panel temp"
+                },
+                {
+                    "TestID": 213,
+                    "TestIDDesc": "Two Ox Auto enable mode 1 = on"
+                },
+                {
+                    "TestID": 215,
+                    "TestIDDesc": "Sec O2 Total Flow ILPs"
+                },
+                {
+                    "TestID": 250,
+                    "TestIDDesc": "SWL1 WaterInlet Flow"
+                },
+                {
+                    "TestID": 251,
+                    "TestIDDesc": "SWL1 Water Outlet Flow"
+                },
+                {
+                    "TestID": 252,
+                    "TestIDDesc": "SWL1 Outlet Water temp"
+                },
+                {
+                    "TestID": 253,
+                    "TestIDDesc": "SWL1 Gas flow "
+                },
+                {
+                    "TestID": 254,
+                    "TestIDDesc": "SWL1 Gas Temp"
+                },
+                {
+                    "TestID": 255,
+                    "TestIDDesc": "SWL1 Heat Loss"
+                },
+                {
+                    "TestID": 257,
+                    "TestIDDesc": "SWL1 Enabled"
+                },
+                {
+                    "TestID": 258,
+                    "TestIDDesc": "SWL1 panel humidity"
+                },
+                {
+                    "TestID": 260,
+                    "TestIDDesc": "NWL1 water inlet flow"
+                },
+                {
+                    "TestID": 261,
+                    "TestIDDesc": "NWL1 Water Outlet flow"
+                },
+                {
+                    "TestID": 262,
+                    "TestIDDesc": "NWL1 Outlet Water temp"
+                },
+                {
+                    "TestID": 263,
+                    "TestIDDesc": "NWL1 Gas Flow"
+                },
+                {
+                    "TestID": 264,
+                    "TestIDDesc": "NWL1 Gas Temp"
+                },
+                {
+                    "TestID": 265,
+                    "TestIDDesc": "NWL1 Heat Loss"
+                },
+                {
+                    "TestID": 267,
+                    "TestIDDesc": "NWL1 Enabled"
+                },
+                {
+                    "TestID": 268,
+                    "TestIDDesc": "NWL1 Panel humidity"
+                },
+                {
+                    "TestID": 270,
+                    "TestIDDesc": "ESTL1 Water Inlet Flow"
+                },
+                {
+                    "TestID": 271,
+                    "TestIDDesc": "ESTL1 Water outlet flow"
+                },
+                {
+                    "TestID": 272,
+                    "TestIDDesc": "ESTL1 Outlet water temp"
+                },
+                {
+                    "TestID": 273,
+                    "TestIDDesc": "ESTL1 Gas flow"
+                },
+                {
+                    "TestID": 274,
+                    "TestIDDesc": "ESTL1 Gas Temp"
+                },
+                {
+                    "TestID": 275,
+                    "TestIDDesc": "ESTL1 Heat Loss"
+                },
+                {
+                    "TestID": 277,
+                    "TestIDDesc": "ESTL1 Enabled"
+                },
+                {
+                    "TestID": 278,
+                    "TestIDDesc": "ESTL1 Panel humidity"
+                },
+                {
+                    "TestID": 279,
+                    "TestIDDesc": "Sec O2 Skid Humidity"
+                },
+                {
+                    "TestID": 280,
+                    "TestIDDesc": "Combustion pressure in in-H2O"
+                },
+                {
+                    "TestID": 281,
+                    "TestIDDesc": "Sec O2 inj flow meter 36311 Pressure"
+                },
+                {
+                    "TestID": 290,
+                    "TestIDDesc": "Venturi Damper position"
+                },
+                {
+                    "TestID": 300,
+                    "TestIDDesc": "Hot Blast Flow (FT 1)"
+                },
+                {
+                    "TestID": 301,
+                    "TestIDDesc": "Hot Blast Flow (FT 2)"
+                },
+                {
+                    "TestID": 302,
+                    "TestIDDesc": "Hot Blast Flow (FT 3)"
+                },
+                {
+                    "TestID": 303,
+                    "TestIDDesc": "Masstron Temp (FT 1)"
+                },
+                {
+                    "TestID": 304,
+                    "TestIDDesc": "Masstron Temp (FT 2)"
+                },
+                {
+                    "TestID": 305,
+                    "TestIDDesc": "Masstron Temp (FT 3)"
+                },
+                {
+                    "TestID": 306,
+                    "TestIDDesc": "MassTron FT 1 Enabled"
+                },
+                {
+                    "TestID": 307,
+                    "TestIDDesc": "MassTron FT 2 Enabled"
+                },
+                {
+                    "TestID": 308,
+                    "TestIDDesc": "MassTron FT 3 Enabled"
+                },
+                {
+                    "TestID": 310,
+                    "TestIDDesc": "Cupola Radar Control panel temp"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 56,
+            "ProcessIDDesc": "South Asea",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Conductivity Ratio"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Reactance"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Resistance"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "KW"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "East Bushing Current"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "West Bushing Current"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Series Cap step"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Furnace number"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Line Voltage"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Line Current"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Series Cap Voltage"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Furnace Voltage"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Furnace Current"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Asea TC1"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "Asea TC2"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Asea TC3"
+                },
+                {
+                    "TestID": 17,
+                    "TestIDDesc": "Asea TC4"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "Asea TC5"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Asea TC6"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Asea TC7"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Asea TC8"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "Cupola Trough Pyrometer Temp"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "Cupola Pyrometer Confidence Level"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "KW Hour"
+                },
+                {
+                    "TestID": 25,
+                    "TestIDDesc": "Furnace faulted"
+                },
+                {
+                    "TestID": 29,
+                    "TestIDDesc": "South Asea Parallel Step"
+                },
+                {
+                    "TestID": 30,
+                    "TestIDDesc": "Parallel Cap KVAR"
+                },
+                {
+                    "TestID": 31,
+                    "TestIDDesc": "Series Cap KVAR"
+                },
+                {
+                    "TestID": 804,
+                    "TestIDDesc": "Power Meter KW"
+                },
+                {
+                    "TestID": 809,
+                    "TestIDDesc": "Power Meter Line Voltage"
+                },
+                {
+                    "TestID": 810,
+                    "TestIDDesc": "Power Meter Line Current"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 57,
+            "ProcessIDDesc": "North Asea",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Conductivity Ratio"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Reactance"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Resistance"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "KW"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "East Bushing Current"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "West Bushing Current"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Series Cap step"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Furnace number"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Line Voltage"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Line Current"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Series Cap Voltage"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Furnace Voltage"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "Furnace Current"
+                },
+                {
+                    "TestID": 14,
+                    "TestIDDesc": "Asea TC1"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "Asea TC2"
+                },
+                {
+                    "TestID": 16,
+                    "TestIDDesc": "Asea TC3"
+                },
+                {
+                    "TestID": 17,
+                    "TestIDDesc": "Asea TC4"
+                },
+                {
+                    "TestID": 18,
+                    "TestIDDesc": "Asea TC5"
+                },
+                {
+                    "TestID": 19,
+                    "TestIDDesc": "Asea TC6"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Asea TC7"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Asea TC8"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "KW Hour"
+                },
+                {
+                    "TestID": 25,
+                    "TestIDDesc": "Furnace faulted"
+                },
+                {
+                    "TestID": 29,
+                    "TestIDDesc": "North Asea Parallel Step"
+                },
+                {
+                    "TestID": 30,
+                    "TestIDDesc": "N Parallel Cap KVAR"
+                },
+                {
+                    "TestID": 31,
+                    "TestIDDesc": "N Series Cap KVAR"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 58,
+            "ProcessIDDesc": "Asea Hydraulic/Position",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Asea 1 Supply line Temp"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Asea 1 Return line temp"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Asea 2 Supply line temp"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Asea 2 Return line temp"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Asea 3 Supply line temp"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Asea 3 Return line temp"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Asea 1 Supply line pressure"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Asea 1 return line pressure"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Asea 2 Supply line pressure"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "Asea 2 return line pressure"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "Asea 3 Supply line pressure"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Asea 3 return line pressure"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 60,
+            "ProcessIDDesc": "Contact Water",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Filter Press Discharge PH"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Secondary Quench Pump 1 run hours"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Secondary Quench pump 2 run hours"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Demister Pump 1 run hours"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Demister Pump 2 run hours"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Venturi pump 1 run hours"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Venturi pump 2 run hours"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Discharge water to truck bay"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "Discharge water to city drain"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": " Filter Press Discharge FB Totalizer"
+                },
+                {
+                    "TestID": 15,
+                    "TestIDDesc": "Lime Slurry batch request"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "Secondary Quench water flow"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "Venturi water flow"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "Demister water flow"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "Seconday quench pump 1 amps"
+                },
+                {
+                    "TestID": 24,
+                    "TestIDDesc": "Secondary quench pump 2 amps"
+                },
+                {
+                    "TestID": 25,
+                    "TestIDDesc": "Venturi pump 1 amps"
+                },
+                {
+                    "TestID": 26,
+                    "TestIDDesc": "Venturi pump 2 amps"
+                },
+                {
+                    "TestID": 27,
+                    "TestIDDesc": "Demister pump 1 amps"
+                },
+                {
+                    "TestID": 28,
+                    "TestIDDesc": "Demister pump 2 amps"
+                },
+                {
+                    "TestID": 30,
+                    "TestIDDesc": "Lamella PH probe"
+                },
+                {
+                    "TestID": 31,
+                    "TestIDDesc": "Floc tank PH probe"
+                },
+                {
+                    "TestID": 100,
+                    "TestIDDesc": "South Filter Press Discharge Current Flow"
+                },
+                {
+                    "TestID": 101,
+                    "TestIDDesc": "South Filter Press Discharge Totalized GPM"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 71,
+            "ProcessIDDesc": "Clam shell lift",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Pattern ID"
+                },
+                {
+                    "TestID": 81,
+                    "TestIDDesc": "Hydraulic oil temp deg F"
+                },
+                {
+                    "TestID": 82,
+                    "TestIDDesc": "Catching the Mold start height"
+                },
+                {
+                    "TestID": 83,
+                    "TestIDDesc": "Height after delay time (Catching the mold)"
+                },
+                {
+                    "TestID": 84,
+                    "TestIDDesc": "Maximum clamshell lift pressure seen during the catch"
+                },
+                {
+                    "TestID": 85,
+                    "TestIDDesc": "NE Clamshell door max pressure seen during the catch"
+                },
+                {
+                    "TestID": 86,
+                    "TestIDDesc": "SE Clamshell door max pressure seen during the catch"
+                },
+                {
+                    "TestID": 87,
+                    "TestIDDesc": "SW Clamshell door max pressure seen during the catch"
+                },
+                {
+                    "TestID": 88,
+                    "TestIDDesc": "NW Clamshell door max pressure seen during the catch"
+                },
+                {
+                    "TestID": 89,
+                    "TestIDDesc": "NE Clamshell door max valve output up direction"
+                },
+                {
+                    "TestID": 90,
+                    "TestIDDesc": "NE Clamshell door max valve output down direction"
+                },
+                {
+                    "TestID": 91,
+                    "TestIDDesc": "NE Clamshell door max spool position up direction"
+                },
+                {
+                    "TestID": 92,
+                    "TestIDDesc": "NE Clamshell door max spool position down direction"
+                },
+                {
+                    "TestID": 93,
+                    "TestIDDesc": "NW Clamshell door max valve output up direction"
+                },
+                {
+                    "TestID": 94,
+                    "TestIDDesc": "NW Clamshell door max valve output down direction"
+                },
+                {
+                    "TestID": 95,
+                    "TestIDDesc": "NW Clamshell door max spool position up direction"
+                },
+                {
+                    "TestID": 96,
+                    "TestIDDesc": "NW Clamshell door max spool position down direction"
+                },
+                {
+                    "TestID": 97,
+                    "TestIDDesc": "SE Clamshell door max valve output up direction"
+                },
+                {
+                    "TestID": 98,
+                    "TestIDDesc": "SE Clamshell door max valve output down direction"
+                },
+                {
+                    "TestID": 99,
+                    "TestIDDesc": "SE Clamshell door max spool position up direction"
+                },
+                {
+                    "TestID": 100,
+                    "TestIDDesc": "SE Clamshell door max spool position down direction"
+                },
+                {
+                    "TestID": 101,
+                    "TestIDDesc": "SW Clamshell door max valve output up direction"
+                },
+                {
+                    "TestID": 102,
+                    "TestIDDesc": "SW Clamshell door max valve output down direction"
+                },
+                {
+                    "TestID": 103,
+                    "TestIDDesc": "SW Clamshell door max spool position up direction"
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "SW Clamshell door max spool position down direction"
+                },
+                {
+                    "TestID": 105,
+                    "TestIDDesc": "Punchout in Bypass"
+                },
+                {
+                    "TestID": 106,
+                    "TestIDDesc": "Cleanout in Bypass"
+                },
+                {
+                    "TestID": 110,
+                    "TestIDDesc": "West Carrier Conv Master Amps"
+                },
+                {
+                    "TestID": 111,
+                    "TestIDDesc": "West Carrier Conv Slave Amps"
+                },
+                {
+                    "TestID": 112,
+                    "TestIDDesc": "East Carrier Conv Master Amps"
+                },
+                {
+                    "TestID": 113,
+                    "TestIDDesc": "East Carrier Conv Slave Amps"
+                },
+                {
+                    "TestID": 501,
+                    "TestIDDesc": "Flask in Dumper Prox Usage"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 80,
+            "ProcessIDDesc": "Vent System",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "North Dust Collector Diff Pressure"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "North Dust Collector Water flow"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "North Dust Collector Fan amps"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "North water flow to dust collector"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "North sludge tank West pump amps"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "North Sludge tank East pump amps"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "South Dust Collector Diff Pressure"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "South Dust Collector Water Flow"
+                },
+                {
+                    "TestID": 9,
+                    "TestIDDesc": "South Dust Collector fan amps"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "South Sludge tank East Pump amps"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "South Sludge tank West pump amps"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "Fines Damper position open percentage"
+                },
+                {
+                    "TestID": 73,
+                    "TestIDDesc": "Forces Present in Processor"
+                },
+                {
+                    "TestID": 74,
+                    "TestIDDesc": "Forces Enabled in Processor"
+                },
+                {
+                    "TestID": 100,
+                    "TestIDDesc": "South Fab shop fan not running"
+                },
+                {
+                    "TestID": 101,
+                    "TestIDDesc": "North Fab shop fan not running"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 90,
+            "ProcessIDDesc": "North Filter Press",
+            "Tests": [
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "Processor Low Battery"
+                },
+                {
+                    "TestID": 800,
+                    "TestIDDesc": "North filter press discharge water gpm"
+                },
+                {
+                    "TestID": 801,
+                    "TestIDDesc": "North filter press total GPM since last transaction"
+                },
+                {
+                    "TestID": 802,
+                    "TestIDDesc": "North Filter press discharge current flow"
+                },
+                {
+                    "TestID": 803,
+                    "TestIDDesc": "North Filter Press Discharge Conductivity"
+                },
+                {
+                    "TestID": 804,
+                    "TestIDDesc": "North Filter Press Discharge Water Temp \u00b0F"
+                },
+                {
+                    "TestID": 805,
+                    "TestIDDesc": "Machine Cooling Tower Inlet Pressure"
+                },
+                {
+                    "TestID": 806,
+                    "TestIDDesc": "Machine Cooling Tower Outlet Pressure"
+                },
+                {
+                    "TestID": 807,
+                    "TestIDDesc": "Filter Differential Pressure"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 99,
+            "ProcessIDDesc": "Finishing Dust Collectors",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Shotblast 1 Hopper Fill Level"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Shotblast 2 Hopper Fill Level"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Shotblast 3 Hopper Fill Level"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "ShotBlast 4 Hopper Fill Level"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 100,
+            "ProcessIDDesc": "Core Room Dakota Scrubber",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Water Level"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Differential Pressure"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "PH"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Flow"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "TeaGas PSI"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "North_TeaGas_PSI"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "South Tea Gas Day Tank Full"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "North Tea Gas Day Tank Full"
+                },
+                {
+                    "TestID": 550,
+                    "TestIDDesc": "Inst. Flow"
+                },
+                {
+                    "TestID": 551,
+                    "TestIDDesc": "Air Pressure"
+                },
+                {
+                    "TestID": 552,
+                    "TestIDDesc": "Total Flow"
+                },
+                {
+                    "TestID": 553,
+                    "TestIDDesc": "Air Temperature"
+                },
+                {
+                    "TestID": 554,
+                    "TestIDDesc": "Dew Point"
+                },
+                {
+                    "TestID": 555,
+                    "TestIDDesc": "Humidity"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 101,
+            "ProcessIDDesc": "CB 26",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Tank pressure at the start of Blow"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Greatest sand head psi seen during blow"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Lowest head pressure seen during blow"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Head presure when diff pressure is less than 3 psi"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Cycle Number"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Time for tand and head pressure to be less than 3 psi"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Time when Greatest head pressure seen during blow"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Time when lowest head pressure seen during blow cycle"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 103,
+            "ProcessIDDesc": "Sutter 13",
+            "Tests": [
+                {
+                    "TestID": 600,
+                    "TestIDDesc": "Cycle Counter"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                },
+                {
+                    "TestID": 602,
+                    "TestIDDesc": "Purge air Time"
+                },
+                {
+                    "TestID": 603,
+                    "TestIDDesc": "Blow air pressure"
+                },
+                {
+                    "TestID": 604,
+                    "TestIDDesc": "Tea gas on time"
+                },
+                {
+                    "TestID": 605,
+                    "TestIDDesc": "Low gas on time"
+                },
+                {
+                    "TestID": 606,
+                    "TestIDDesc": "High gas on time"
+                },
+                {
+                    "TestID": 607,
+                    "TestIDDesc": "Blow sand on time"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 104,
+            "ProcessIDDesc": "Sutter 14",
+            "Tests": [
+                {
+                    "TestID": 600,
+                    "TestIDDesc": "Cycle Counter"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                },
+                {
+                    "TestID": 602,
+                    "TestIDDesc": "Purge air Time"
+                },
+                {
+                    "TestID": 603,
+                    "TestIDDesc": "Blow air pressure"
+                },
+                {
+                    "TestID": 604,
+                    "TestIDDesc": "Tea gas on time"
+                },
+                {
+                    "TestID": 605,
+                    "TestIDDesc": "Low gas on time"
+                },
+                {
+                    "TestID": 606,
+                    "TestIDDesc": "High gas on time"
+                },
+                {
+                    "TestID": 607,
+                    "TestIDDesc": "Blow sand on time"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 108,
+            "ProcessIDDesc": "Sutter 8",
+            "Tests": [
+                {
+                    "TestID": 600,
+                    "TestIDDesc": "Cycle Counter"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                },
+                {
+                    "TestID": 602,
+                    "TestIDDesc": "Purge air Time"
+                },
+                {
+                    "TestID": 603,
+                    "TestIDDesc": "Blow air pressure"
+                },
+                {
+                    "TestID": 604,
+                    "TestIDDesc": "Tea gas on time"
+                },
+                {
+                    "TestID": 605,
+                    "TestIDDesc": "Low gas on time"
+                },
+                {
+                    "TestID": 606,
+                    "TestIDDesc": "High gas on time"
+                },
+                {
+                    "TestID": 607,
+                    "TestIDDesc": "Blow sand on time"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 122,
+            "ProcessIDDesc": "HCB22-36",
+            "Tests": [
+                {
+                    "TestID": 600,
+                    "TestIDDesc": "Cycle Counter"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                },
+                {
+                    "TestID": 603,
+                    "TestIDDesc": "Blow air pressure"
+                },
+                {
+                    "TestID": 604,
+                    "TestIDDesc": "Tea gas on time"
+                },
+                {
+                    "TestID": 605,
+                    "TestIDDesc": "Low gas on time"
+                },
+                {
+                    "TestID": 607,
+                    "TestIDDesc": "Blow sand on time"
+                },
+                {
+                    "TestID": 608,
+                    "TestIDDesc": "Mixer Run hours"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 123,
+            "ProcessIDDesc": "CB16_East",
+            "Tests": [
+                {
+                    "TestID": 599,
+                    "TestIDDesc": "Recipe Number"
+                },
+                {
+                    "TestID": 600,
+                    "TestIDDesc": "Cycle Counter"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                },
+                {
+                    "TestID": 602,
+                    "TestIDDesc": "Purge air Time"
+                },
+                {
+                    "TestID": 603,
+                    "TestIDDesc": "Blow air pressure"
+                },
+                {
+                    "TestID": 605,
+                    "TestIDDesc": "Low gas on time"
+                },
+                {
+                    "TestID": 606,
+                    "TestIDDesc": "High gas on time"
+                },
+                {
+                    "TestID": 607,
+                    "TestIDDesc": "Blow sand on time"
+                },
+                {
+                    "TestID": 608,
+                    "TestIDDesc": "Mixer Run hours"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 124,
+            "ProcessIDDesc": "CB16_West",
+            "Tests": [
+                {
+                    "TestID": 599,
+                    "TestIDDesc": "Recipe Number"
+                },
+                {
+                    "TestID": 600,
+                    "TestIDDesc": "Cycle Counter"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                },
+                {
+                    "TestID": 602,
+                    "TestIDDesc": "Purge air Time"
+                },
+                {
+                    "TestID": 603,
+                    "TestIDDesc": "Blow air pressure"
+                },
+                {
+                    "TestID": 605,
+                    "TestIDDesc": "Low gas on time"
+                },
+                {
+                    "TestID": 606,
+                    "TestIDDesc": "High gas on time"
+                },
+                {
+                    "TestID": 607,
+                    "TestIDDesc": "Blow sand on time"
+                },
+                {
+                    "TestID": 608,
+                    "TestIDDesc": "Mixer Run hours"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 200,
+            "ProcessIDDesc": "Grind Cell 2",
+            "Tests": [
+                {
+                    "TestID": 600,
+                    "TestIDDesc": "Cycle Counter"
+                },
+                {
+                    "TestID": 601,
+                    "TestIDDesc": "Last cycle, overall cycle time"
+                },
+                {
+                    "TestID": 650,
+                    "TestIDDesc": "LH Total"
+                },
+                {
+                    "TestID": 651,
+                    "TestIDDesc": "RH Total"
+                },
+                {
+                    "TestID": 660,
+                    "TestIDDesc": "Belt sander greatest torque seen"
+                },
+                {
+                    "TestID": 661,
+                    "TestIDDesc": "Belt sander slowest belt speed seen"
+                },
+                {
+                    "TestID": 662,
+                    "TestIDDesc": "Belt sander lowest compliance force seen"
+                },
+                {
+                    "TestID": 663,
+                    "TestIDDesc": "Spindle greatest torque seen"
+                },
+                {
+                    "TestID": 664,
+                    "TestIDDesc": "Spindle slowest speed seen"
+                },
+                {
+                    "TestID": 665,
+                    "TestIDDesc": "Spindle compliance greatest position seen"
+                },
+                {
+                    "TestID": 666,
+                    "TestIDDesc": "Spindle compliance lowest position seen"
+                },
+                {
+                    "TestID": 667,
+                    "TestIDDesc": "Spindle mode (On - Force mode, Off - Position mode) "
+                },
+                {
+                    "TestID": 668,
+                    "TestIDDesc": "Belt Cycle Count"
+                },
+                {
+                    "TestID": 669,
+                    "TestIDDesc": "Laser inspection 1 reading"
+                },
+                {
+                    "TestID": 670,
+                    "TestIDDesc": "Laser inspection 2 reading"
+                },
+                {
+                    "TestID": 671,
+                    "TestIDDesc": "laser inspection 3 reading"
+                },
+                {
+                    "TestID": 672,
+                    "TestIDDesc": "Robot told Good_Bad"
+                },
+                {
+                    "TestID": 700,
+                    "TestIDDesc": "Grind Cell 2 Coolmate Temp"
+                },
+                {
+                    "TestID": 701,
+                    "TestIDDesc": "Grind Cell 2 Coolmate GPM "
+                },
+                {
+                    "TestID": 702,
+                    "TestIDDesc": "Grind Cell 2 System PSI"
+                },
+                {
+                    "TestID": 703,
+                    "TestIDDesc": "Infeed RH Laser"
+                },
+                {
+                    "TestID": 704,
+                    "TestIDDesc": "Infeed LH Laser"
+                },
+                {
+                    "TestID": 710,
+                    "TestIDDesc": "Spindle vibration "
+                },
+                {
+                    "TestID": 711,
+                    "TestIDDesc": "Spindle Temp"
+                },
+                {
+                    "TestID": 720,
+                    "TestIDDesc": "Sander vibration"
+                },
+                {
+                    "TestID": 721,
+                    "TestIDDesc": "Sander temp"
+                },
+                {
+                    "TestID": 722,
+                    "TestIDDesc": "Belt Sander Distance"
+                },
+                {
+                    "TestID": 723,
+                    "TestIDDesc": "Belt Sander Pressure"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 240,
+            "ProcessIDDesc": "Cope Mold Scanner",
+            "Tests": [
+                {
+                    "TestID": 2001,
+                    "TestIDDesc": "Scanner Result 1"
+                },
+                {
+                    "TestID": 2002,
+                    "TestIDDesc": "Scanner Result 2"
+                },
+                {
+                    "TestID": 2003,
+                    "TestIDDesc": "Scanner Result 3"
+                },
+                {
+                    "TestID": 2004,
+                    "TestIDDesc": "Scanner Result 4"
+                },
+                {
+                    "TestID": 2005,
+                    "TestIDDesc": "Scanner Result 5"
+                },
+                {
+                    "TestID": 2006,
+                    "TestIDDesc": "Scanner Result 6"
+                },
+                {
+                    "TestID": 2007,
+                    "TestIDDesc": "Scanner Result 7"
+                },
+                {
+                    "TestID": 2008,
+                    "TestIDDesc": "Scanner Result 8"
+                },
+                {
+                    "TestID": 2009,
+                    "TestIDDesc": "Scanner Result 9"
+                },
+                {
+                    "TestID": 2010,
+                    "TestIDDesc": "Scanner Result 10"
+                },
+                {
+                    "TestID": 2011,
+                    "TestIDDesc": "Scanner Result 11"
+                },
+                {
+                    "TestID": 2012,
+                    "TestIDDesc": "Scanner Result 12"
+                },
+                {
+                    "TestID": 2013,
+                    "TestIDDesc": "Scanner Result 13"
+                },
+                {
+                    "TestID": 2014,
+                    "TestIDDesc": "Scanner Result 14"
+                },
+                {
+                    "TestID": 2015,
+                    "TestIDDesc": "Scanner Result 15"
+                },
+                {
+                    "TestID": 2016,
+                    "TestIDDesc": "Scanner Result 16"
+                },
+                {
+                    "TestID": 2017,
+                    "TestIDDesc": "Scanner Result 17"
+                },
+                {
+                    "TestID": 2018,
+                    "TestIDDesc": "Scanner Result 18"
+                },
+                {
+                    "TestID": 2019,
+                    "TestIDDesc": "Scanner Result 19"
+                },
+                {
+                    "TestID": 2020,
+                    "TestIDDesc": "Scanner Result 20"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 310,
+            "ProcessIDDesc": "Sand System",
+            "Tests": [
+                {
+                    "TestID": 802,
+                    "TestIDDesc": "Return sand temp"
+                },
+                {
+                    "TestID": 803,
+                    "TestIDDesc": "Cope plow down"
+                },
+                {
+                    "TestID": 804,
+                    "TestIDDesc": "Drag plow down"
+                },
+                {
+                    "TestID": 805,
+                    "TestIDDesc": "Sand bin feet from bottom (1-20 Feet)"
+                },
+                {
+                    "TestID": 806,
+                    "TestIDDesc": "Water flow in blending drum"
+                },
+                {
+                    "TestID": 807,
+                    "TestIDDesc": "Blending drum valve 1 on"
+                },
+                {
+                    "TestID": 808,
+                    "TestIDDesc": "Blending drum valve 2 on"
+                },
+                {
+                    "TestID": 809,
+                    "TestIDDesc": "Blending drum valve 3 on"
+                },
+                {
+                    "TestID": 810,
+                    "TestIDDesc": "Blending drum discharge sand temp"
+                },
+                {
+                    "TestID": 811,
+                    "TestIDDesc": "Return sand temp after drag shake oscillator"
+                },
+                {
+                    "TestID": 812,
+                    "TestIDDesc": "Return sand temp after drag shake oscillator averaged 20 sec"
+                },
+                {
+                    "TestID": 820,
+                    "TestIDDesc": "Sand Bin Height Enress Hauser"
+                },
+                {
+                    "TestID": 900,
+                    "TestIDDesc": "East Muller Batching"
+                },
+                {
+                    "TestID": 950,
+                    "TestIDDesc": "West Muller Batching"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 350,
+            "ProcessIDDesc": "RTO",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Cold Face 1 Temp"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Cold Face 2 Temp"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Cold Face 3 Temp"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Cold Face 4 Temp"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Cold Face 5 Temp"
+                },
+                {
+                    "TestID": 43,
+                    "TestIDDesc": "RTO motor RTD 1 in Deg F"
+                },
+                {
+                    "TestID": 44,
+                    "TestIDDesc": "RTO motor RTD 2 in Deg F"
+                },
+                {
+                    "TestID": 45,
+                    "TestIDDesc": "RTO motor RTD 3 in Deg F"
+                },
+                {
+                    "TestID": 46,
+                    "TestIDDesc": "Average chamber temperature"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 353,
+            "ProcessIDDesc": "West Carrier Conveyor",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Master Speed: RPM"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Angle: Deg"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Mode 1=Recipe 2=Manual 3=Preset"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Master Current: Amps"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Recipe Number"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Slave Current: Amps"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Slave Speed: RPM"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Moldcar At Dumper"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 354,
+            "ProcessIDDesc": "East Carrier Conveyor",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Master Speed: RPM"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Angle: Deg"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Mode 1=Recipe 2=Manual 3=Preset"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "Master Current: Amps"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "Recipe Number"
+                },
+                {
+                    "TestID": 6,
+                    "TestIDDesc": "Slave Current: Amps"
+                },
+                {
+                    "TestID": 7,
+                    "TestIDDesc": "Slave Speed: RPM"
+                },
+                {
+                    "TestID": 8,
+                    "TestIDDesc": "Moldcar At Dumper"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 500,
+            "ProcessIDDesc": "D1_Substation",
+            "Tests": [
+                {
+                    "TestID": 500,
+                    "TestIDDesc": "Phase1 Voltage to Ground"
+                },
+                {
+                    "TestID": 501,
+                    "TestIDDesc": "Phase2 Voltage to Ground"
+                },
+                {
+                    "TestID": 502,
+                    "TestIDDesc": "Phase3 Voltage to Ground"
+                },
+                {
+                    "TestID": 503,
+                    "TestIDDesc": "Average Voltage Phase to Ground"
+                },
+                {
+                    "TestID": 504,
+                    "TestIDDesc": "Phase1 to Phase2 Voltage"
+                },
+                {
+                    "TestID": 505,
+                    "TestIDDesc": "Phase2 to Phase3 Voltage"
+                },
+                {
+                    "TestID": 506,
+                    "TestIDDesc": "Phase3 to Phase1 Voltage"
+                },
+                {
+                    "TestID": 507,
+                    "TestIDDesc": "Average Phase to Phase Voltage"
+                },
+                {
+                    "TestID": 508,
+                    "TestIDDesc": "Phase1 Current"
+                },
+                {
+                    "TestID": 509,
+                    "TestIDDesc": "Phase2 Current"
+                },
+                {
+                    "TestID": 510,
+                    "TestIDDesc": "Phase3 Current"
+                },
+                {
+                    "TestID": 511,
+                    "TestIDDesc": "Average Current"
+                },
+                {
+                    "TestID": 512,
+                    "TestIDDesc": "Line Frequency"
+                },
+                {
+                    "TestID": 513,
+                    "TestIDDesc": "Total kW"
+                },
+                {
+                    "TestID": 514,
+                    "TestIDDesc": "Total kVAR"
+                },
+                {
+                    "TestID": 515,
+                    "TestIDDesc": "Total kVA"
+                },
+                {
+                    "TestID": 516,
+                    "TestIDDesc": "Total True Power Factor"
+                },
+                {
+                    "TestID": 517,
+                    "TestIDDesc": "Total Displacement Power Factor"
+                },
+                {
+                    "TestID": 518,
+                    "TestIDDesc": "Average Total Harmonic Distortion Phase to Ground"
+                },
+                {
+                    "TestID": 519,
+                    "TestIDDesc": "Average Total Harmonic Distortion PHase to Phase"
+                },
+                {
+                    "TestID": 520,
+                    "TestIDDesc": "Average Total Harmonic Distortion Current"
+                },
+                {
+                    "TestID": 521,
+                    "TestIDDesc": "Voltage Percent Unbalance"
+                },
+                {
+                    "TestID": 522,
+                    "TestIDDesc": "Current Percent Unbalance"
+                },
+                {
+                    "TestID": 523,
+                    "TestIDDesc": "kWh"
+                },
+                {
+                    "TestID": 524,
+                    "TestIDDesc": "kVARh"
+                },
+                {
+                    "TestID": 525,
+                    "TestIDDesc": "kVAh"
+                },
+                {
+                    "TestID": 526,
+                    "TestIDDesc": "kAh"
+                },
+                {
+                    "TestID": 527,
+                    "TestIDDesc": "Demand Period Average kW"
+                },
+                {
+                    "TestID": 528,
+                    "TestIDDesc": "Demand Period Average kVAR"
+                },
+                {
+                    "TestID": 529,
+                    "TestIDDesc": "Demand Period Average kVA"
+                },
+                {
+                    "TestID": 530,
+                    "TestIDDesc": "Demand Period Average Power Factor"
+                },
+                {
+                    "TestID": 531,
+                    "TestIDDesc": "Demand Period Average Current"
+                },
+                {
+                    "TestID": 532,
+                    "TestIDDesc": "Total kVA - Largest seen"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 501,
+            "ProcessIDDesc": "D2_Substation",
+            "Tests": [
+                {
+                    "TestID": 500,
+                    "TestIDDesc": "Phase1 Voltage to Ground"
+                },
+                {
+                    "TestID": 501,
+                    "TestIDDesc": "Phase2 Voltage to Ground"
+                },
+                {
+                    "TestID": 502,
+                    "TestIDDesc": "Phase3 Voltage to Ground"
+                },
+                {
+                    "TestID": 503,
+                    "TestIDDesc": "Average Voltage Phase to Ground"
+                },
+                {
+                    "TestID": 504,
+                    "TestIDDesc": "Phase1 to Phase2 Voltage"
+                },
+                {
+                    "TestID": 505,
+                    "TestIDDesc": "Phase2 to Phase3 Voltage"
+                },
+                {
+                    "TestID": 506,
+                    "TestIDDesc": "Phase3 to Phase1 Voltage"
+                },
+                {
+                    "TestID": 507,
+                    "TestIDDesc": "Average Phase to Phase Voltage"
+                },
+                {
+                    "TestID": 508,
+                    "TestIDDesc": "Phase1 Current"
+                },
+                {
+                    "TestID": 509,
+                    "TestIDDesc": "Phase2 Current"
+                },
+                {
+                    "TestID": 510,
+                    "TestIDDesc": "Phase3 Current"
+                },
+                {
+                    "TestID": 511,
+                    "TestIDDesc": "Average Current"
+                },
+                {
+                    "TestID": 512,
+                    "TestIDDesc": "Line Frequency"
+                },
+                {
+                    "TestID": 513,
+                    "TestIDDesc": "Total kW"
+                },
+                {
+                    "TestID": 514,
+                    "TestIDDesc": "Total kVAR"
+                },
+                {
+                    "TestID": 515,
+                    "TestIDDesc": "Total kVA"
+                },
+                {
+                    "TestID": 516,
+                    "TestIDDesc": "Total True Power Factor"
+                },
+                {
+                    "TestID": 517,
+                    "TestIDDesc": "Total Displacement Power Factor"
+                },
+                {
+                    "TestID": 518,
+                    "TestIDDesc": "Average Total Harmonic Distortion Phase to Ground"
+                },
+                {
+                    "TestID": 519,
+                    "TestIDDesc": "Average Total Harmonic Distortion PHase to Phase"
+                },
+                {
+                    "TestID": 520,
+                    "TestIDDesc": "Average Total Harmonic Distortion Current"
+                },
+                {
+                    "TestID": 521,
+                    "TestIDDesc": "Voltage Percent Unbalance"
+                },
+                {
+                    "TestID": 522,
+                    "TestIDDesc": "Current Percent Unbalance"
+                },
+                {
+                    "TestID": 523,
+                    "TestIDDesc": "kWh"
+                },
+                {
+                    "TestID": 524,
+                    "TestIDDesc": "kVARh"
+                },
+                {
+                    "TestID": 525,
+                    "TestIDDesc": "kVAh"
+                },
+                {
+                    "TestID": 526,
+                    "TestIDDesc": "kAh"
+                },
+                {
+                    "TestID": 527,
+                    "TestIDDesc": "Demand Period Average kW"
+                },
+                {
+                    "TestID": 528,
+                    "TestIDDesc": "Demand Period Average kVAR"
+                },
+                {
+                    "TestID": 529,
+                    "TestIDDesc": "Demand Period Average kVA"
+                },
+                {
+                    "TestID": 530,
+                    "TestIDDesc": "Demand Period Average Power Factor"
+                },
+                {
+                    "TestID": 531,
+                    "TestIDDesc": "Demand Period Average Current"
+                },
+                {
+                    "TestID": 532,
+                    "TestIDDesc": "Total kVA - Largest seen"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 601,
+            "ProcessIDDesc": "Sand System Vibration Analysis",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "Temperature"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "Z Velocity"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "Z Acceleration"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "X Velocity"
+                },
+                {
+                    "TestID": 5,
+                    "TestIDDesc": "X Acceleration"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        },
+        {
+            "ProcessID": 700,
+            "ProcessIDDesc": "Ignition",
+            "Tests": [
+                {
+                    "TestID": 1,
+                    "TestIDDesc": "SQL5 Connected"
+                },
+                {
+                    "TestID": 2,
+                    "TestIDDesc": "SQL5 Queries Per Second"
+                },
+                {
+                    "TestID": 3,
+                    "TestIDDesc": "SQL5 Connection Saturation"
+                },
+                {
+                    "TestID": 4,
+                    "TestIDDesc": "SQL5 AvgQueryTime"
+                },
+                {
+                    "TestID": 10,
+                    "TestIDDesc": "SQL6 Connected"
+                },
+                {
+                    "TestID": 11,
+                    "TestIDDesc": "SQL6 Queries Per Second"
+                },
+                {
+                    "TestID": 12,
+                    "TestIDDesc": "SQL6 Connection Saturation"
+                },
+                {
+                    "TestID": 13,
+                    "TestIDDesc": "SQL6 AvgQueryTime"
+                },
+                {
+                    "TestID": 20,
+                    "TestIDDesc": "SQL7 Connected"
+                },
+                {
+                    "TestID": 21,
+                    "TestIDDesc": "SQL7 Queries Per Second"
+                },
+                {
+                    "TestID": 22,
+                    "TestIDDesc": "SQL7 Connection Saturation"
+                },
+                {
+                    "TestID": 23,
+                    "TestIDDesc": "SQL7 AvgQueryTime"
+                },
+                {
+                    "TestID": 50,
+                    "TestIDDesc": "OPC Server Connected"
+                },
+                {
+                    "TestID": 51,
+                    "TestIDDesc": "Available Disk Space MB"
+                },
+                {
+                    "TestID": 52,
+                    "TestIDDesc": "CPU Usage"
+                },
+                {
+                    "TestID": 53,
+                    "TestIDDesc": "Disk Utilization"
+                },
+                {
+                    "TestID": 54,
+                    "TestIDDesc": "Max Memory"
+                },
+                {
+                    "TestID": 55,
+                    "TestIDDesc": "Memory Usage"
+                },
+                {
+                    "TestID": 56,
+                    "TestIDDesc": "Memory Utilization"
+                },
+                {
+                    "TestID": 60,
+                    "TestIDDesc": "Ignite02 Connected"
+                },
+                {
+                    "TestID": 100,
+                    "TestIDDesc": "MIP Connected"
+                },
+                {
+                    "TestID": 101,
+                    "TestIDDesc": "MIP Throughput"
+                },
+                {
+                    "TestID": 102,
+                    "TestIDDesc": "MIP Mean Response Time"
+                },
+                {
+                    "TestID": 103,
+                    "TestIDDesc": "MIP Max Response Time"
+                },
+                {
+                    "TestID": 104,
+                    "TestIDDesc": "MIP Monitored Item Count"
+                }
+            ],
+            "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
+            "ML Cycled": "FALSE",
+            "hasMoldCar": "FALSE"
+        }
+    ]
+}
