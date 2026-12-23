@@ -1,18 +1,15 @@
-
-
---Join onto MIP records where MIP new ladle on deck =1
-
 Select 
+	("ProcessPLCLastDateTime" - INTERVAL '3 hours')::DATE AS "SpoDay",
 	"ProcessPLCLastDateTime",
-	MAX("DataValue") FILTER (WHERE "TestID" = 1) AS	"Feeder #1 (Steel 1 Borings)",
-	MAX("DataValue") FILTER (WHERE "TestID" = 2) AS	"Feeder #2 (Steel 2 Oil Filters)",
-	MAX("DataValue") FILTER (WHERE "TestID" = 3) AS	"Feeder #3 (Steel 3 Alloy Free)",
-	MAX("DataValue") FILTER (WHERE "TestID" = 4) AS	"Feeder #4 (Sprue 1 Pigs)",
-	MAX("DataValue") FILTER (WHERE "TestID" = 5) AS	"Feeder #5 (Sprue 2 Cu or Moly)",
-	MAX("DataValue") FILTER (WHERE "TestID" = 6) AS	"Feeder #6 (Sprue 3 D4512)",
-	MAX("DataValue") FILTER (WHERE "TestID" = 7) AS	"Metallics tare weight",
-	MAX("DataValue") FILTER (WHERE "TestID" = 8) AS	"Metallics total weight",
-	MAX("DataValue") FILTER (WHERE "TestID" = 9) AS	"Feeder #7 (Alloy 1)",
+	MAX("DataValue") FILTER (WHERE "TestID" = 1)  AS	"Feeder #1 (Steel 1 Borings)",
+	MAX("DataValue") FILTER (WHERE "TestID" = 2)  AS	"Feeder #2 (Steel 2 Oil Filters)",
+	MAX("DataValue") FILTER (WHERE "TestID" = 3)  AS	"Feeder #3 (Steel 3 Alloy Free)",
+	MAX("DataValue") FILTER (WHERE "TestID" = 4)  AS	"Feeder #4 (Sprue 1 Pigs)",
+	MAX("DataValue") FILTER (WHERE "TestID" = 5)  AS	"Feeder #5 (Sprue 2 Cu or Moly)",
+	MAX("DataValue") FILTER (WHERE "TestID" = 6)  AS	"Feeder #6 (Sprue 3 D4512)",
+	MAX("DataValue") FILTER (WHERE "TestID" = 7)  AS	"Metallics tare weight",
+	MAX("DataValue") FILTER (WHERE "TestID" = 8)  AS	"Metallics total weight",
+	MAX("DataValue") FILTER (WHERE "TestID" = 9)  AS	"Feeder #7 (Alloy 1)",
 	MAX("DataValue") FILTER (WHERE "TestID" = 10) AS	"Feeder #8 (Alloy 2)",
 	MAX("DataValue") FILTER (WHERE "TestID" = 11) AS	"Feeder #9 (Alloy 3)",
 	MAX("DataValue") FILTER (WHERE "TestID" = 12) AS	"Feeder #10 (Alloy 4)",
@@ -41,8 +38,11 @@ Select
 	MAX("DataValue") FILTER (WHERE "TestID" = 35) AS	"Test35",
 	MAX("DataValue") FILTER (WHERE "TestID" = 36) AS	"Test36",
 	MAX("DataValue") FILTER (WHERE "TestID" = 37) AS	"Coke Bump",
-	MAX("DataValue") FILTER (WHERE "TestID" = 38) AS	"Storage Feeder empty time"
-FROM public."Amass_ProcessVariable_CS_Master"
-	WHERE "ProcessID" = 50 AND  "ProcessPLCLastDateTime" > NOW() - INTERVAL '14 days'
+	MAX("DataValue") FILTER (WHERE "TestID" = 38) AS	"Storage Feeder empty time",
+	ROW_NUMBER() OVER (ORDER BY "ProcessPLCLastDateTime") AS "LadleID"
+	
+	FROM public."Amass_ProcessVariable_CS_Master" 
+	WHERE "ProcessID" = 50 
+	AND ("ProcessPLCLastDateTime" - INTERVAL '3 hours')::date = '2026-11-12'
 	GROUP BY "ProcessPLCLastDateTime"
 	Order by "ProcessPLCLastDateTime"
