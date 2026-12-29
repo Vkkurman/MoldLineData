@@ -28,6 +28,6 @@ LEFT JOIN (
     FROM public."pm_SpoLadleAddition"
 ) sla
 --remove new ladle flag to extend ladle rows onto all subsequent mip records
-ON mip."LadleID" = sla."LadleID"+1 AND mip."New Ladle on the MIP Deck" = 1
+ON mip."LadleID"-1 = sla."LadleID" AND mip."New Ladle on the MIP Deck" = 1
 
 ORDER BY mip."ProcessPLCLastDateTime"
