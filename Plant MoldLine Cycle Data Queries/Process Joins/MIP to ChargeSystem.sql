@@ -126,7 +126,7 @@ MIPCycleFlag AS (
     FROM MIPRolloverDetection
 ),
 
-SLAAggregatedData AS (
+csAggregatedData AS (
 	Select 
 	("ProcessPLCLastDateTime" - INTERVAL '3 hours')::DATE AS "SpoDay",
 	"ProcessPLCLastDateTime",
@@ -190,44 +190,44 @@ SELECT
 	mip."New Ladle on the MIP Deck",
 	mip."LadleID",
 	mip."Type of cycle end",
-	sla."Feeder #1 (Steel 1 Borings)",
-	sla."Feeder #2 (Steel 2 Oil Filters)",
-	sla."Feeder #3 (Steel 3 Alloy Free)",
-	sla."Feeder #4 (Sprue 1 Pigs)",
-	sla."Feeder #5 (Sprue 2 Cu or Moly)",
-	sla."Feeder #6 (Sprue 3 D4512)",
-	sla."Metallics tare weight",
-	sla."Metallics total weight",
-	sla."Feeder #7 (Alloy 1)",
-	sla."Feeder #8 (Alloy 2)",
-	sla."Feeder #9 (Alloy 3)",
-	sla."Feeder #10 (Alloy 4)",
-	sla."Feeder #11 (Alloy 5)",
-	sla."Alloy tare weight",
-	sla."Alloy Total Weight",
-	sla."South Coke Feeder",
-	sla."Stone Feeder",
-	sla."North Coke Feeder",
-	sla."Non Metallics tare weight",
-	sla."Non Metallics total weight",
-	sla."Feeder #1 Comp Setpoint",
-	sla."Feeder #2 Comp Setpoint",
-	sla."Feeder #3 Comp Setpoint",
-	sla."Feeder #4 Comp Setpoint",
-	sla."Feeder #5 Comp Setpoint",
-	sla."Feeder #6 Comp Setpoint",
-	sla."Feeder #7 Comp Setpoint",
-	sla."Feeder #8 Comp Setpoint",
-	sla."Feeder #9 Comp Setpoint",
-	sla."Feeder #10 Comp Setpoint",
-	sla."Feeder #11 Comp Setpoint",
-	sla."South Coke Comp Setpoint",
-	sla."Stone Comp Setpoint",
-	sla."North Coke Comp Setpoint",
-	sla."Test35",
-	sla."Test36",
-	sla."Coke Bump",
-	sla."Storage Feeder empty time"
+	cs."Feeder #1 (Steel 1 Borings)",
+	cs."Feeder #2 (Steel 2 Oil Filters)",
+	cs."Feeder #3 (Steel 3 Alloy Free)",
+	cs."Feeder #4 (Sprue 1 Pigs)",
+	cs."Feeder #5 (Sprue 2 Cu or Moly)",
+	cs."Feeder #6 (Sprue 3 D4512)",
+	cs."Metallics tare weight",
+	cs."Metallics total weight",
+	cs."Feeder #7 (Alloy 1)",
+	cs."Feeder #8 (Alloy 2)",
+	cs."Feeder #9 (Alloy 3)",
+	cs."Feeder #10 (Alloy 4)",
+	cs."Feeder #11 (Alloy 5)",
+	cs."Alloy tare weight",
+	cs."Alloy Total Weight",
+	cs."South Coke Feeder",
+	cs."Stone Feeder",
+	cs."North Coke Feeder",
+	cs."Non Metallics tare weight",
+	cs."Non Metallics total weight",
+	cs."Feeder #1 Comp Setpoint",
+	cs."Feeder #2 Comp Setpoint",
+	cs."Feeder #3 Comp Setpoint",
+	cs."Feeder #4 Comp Setpoint",
+	cs."Feeder #5 Comp Setpoint",
+	cs."Feeder #6 Comp Setpoint",
+	cs."Feeder #7 Comp Setpoint",
+	cs."Feeder #8 Comp Setpoint",
+	cs."Feeder #9 Comp Setpoint",
+	cs."Feeder #10 Comp Setpoint",
+	cs."Feeder #11 Comp Setpoint",
+	cs."South Coke Comp Setpoint",
+	cs."Stone Comp Setpoint",
+	cs."North Coke Comp Setpoint",
+	cs."Test35",
+	cs."Test36",
+	cs."Coke Bump",
+	cs."Storage Feeder empty time"
 FROM MIPCycleFlag mip
 LEFT JOIN (
     SELECT
@@ -272,9 +272,9 @@ LEFT JOIN (
     "Coke Bump",
     "Storage Feeder empty time",
     "LadleID"
-    FROM SLAAggregatedData
+    FROM csAggregatedData
 
-) sla
+) cs
 --remove new ladle flag to extend ladle rows onto all subsequent mip records
-ON mip."LadleID" = sla."LadleID" AND mip."New Ladle on the MIP Deck" = 1
+ON mip."LadleID" = cs."LadleID" AND mip."New Ladle on the MIP Deck" = 1
 ORDER BY mip."ProcessPLCLastDateTime"

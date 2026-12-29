@@ -34,8 +34,8 @@
 	MAX("F_VAL") FILTER (WHERE "TEST_DAT_F_NAME" = '(%V)') AS "(%V)",
 	MAX("F_VAL") FILTER (WHERE "TEST_DAT_F_NAME" = '(%Zn)') AS "(%Zn)"
 	FROM public."INF-Infinity"
-	WHERE  ("F_SGTM_DateTime_DST_ADJ" > NOW() - INTERVAL '14 Days')
+	WHERE  ("F_SGTM_DateTime_DST_ADJ" - INTERVAL '3 hours')::date = '2026-11-12'
     AND "PRCS_GRP_F_NAME" = '(Holding Iron'
 	AND "TEST_GRP_F_NAME" = 'iron chemistry'
-	GROUP BY "PRCS_DAT_F_NAME","F_SGTM_DateTime_DST_ADJ"
+	GROUP BY "F_SGTM_DateTime_DST_ADJ","PRCS_DAT_F_NAME"
 	ORDER BY "F_SGTM_DateTime_DST_ADJ" desc

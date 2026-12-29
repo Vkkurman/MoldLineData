@@ -36,7 +36,7 @@ CMMBaseData AS (
         MAX("DataValue") FILTER (WHERE "TestID" = 555 ) AS    "Humidity",
         -1 AS "Mold Car Number"
 	FROM public."Amass_ProcessVariable_CS_Master_36HR"
-	WHERE "ProcessID" = 4 AND ("ProcessPLCLastDateTime" - INTERVAL '3 hours')::date = '2026-11-12'
+	WHERE "ProcessID" = 9 AND ("ProcessPLCLastDateTime" - INTERVAL '3 hours')::date = '2026-11-12'
 	GROUP BY "ProcessPLCLastDateTime"
 )
 /* FURUTE add check drag mold/mip for first car number, then apply moldcar numbers from there (by day)*/
@@ -128,6 +128,6 @@ Select
         "ID Mismatch system on",
         "Air Temperature",
         "Humidity"
-        INTO public."pm_CopeMoldMachine"
+        --INTO public."pm_CopeMoldMachine"
 		FROM CMMBaseData
     	Order by "ProcessPLCLastDateTime"

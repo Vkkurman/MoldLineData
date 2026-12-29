@@ -113,7 +113,7 @@
                 {"TestID": 103,"TestIDDesc": "ID change coming in 10 molds" }
             ],
             "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
-            "ML Cycled": "FALSE",
+            "ML Cycled": "TRUE",
             "hasMoldCar": "TRUE"
         },
         {
@@ -132,7 +132,7 @@
                 {"TestID": 404,"TestIDDesc": "Waiting for a mold" }
             ],
             "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
-            "ML Cycled": "FALSE",
+            "ML Cycled": "TRUE",
             "hasMoldCar": "TRUE"
         },
         {
@@ -238,7 +238,7 @@
                 {"TestID": 555,"TestIDDesc": "Humidity" }
             ],
             "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
-            "ML Cycled": "FALSE",
+            "ML Cycled": "TRUE",
             "hasMoldCar": "TRUE"
         },
         {
@@ -500,7 +500,7 @@
                 {"TestID": 500,"TestIDDesc": "Punchout Prox status (1-Both good 2-North bad 3-South bad)" }
             ],
             "Associations": "Aggregated via MAX(DataValue) filtered by TestID",
-            "ML Cycled": "FALSE",
+            "ML Cycled": "TRUE",
             "hasMoldCar": "TRUE"
         },
         {
