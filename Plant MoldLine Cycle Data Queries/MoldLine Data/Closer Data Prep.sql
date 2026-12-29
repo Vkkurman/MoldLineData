@@ -2,19 +2,16 @@ WITH CCLAggregatedData AS (
     SELECT
     ("ProcessPLCLastDateTime" - INTERVAL '3 hours')::date AS "SpoDay",
     "ProcessPLCLastDateTime",
-    MAX("DataValue") FILTER (WHERE "TestID" = 1) AS 	"Pawls Sel (1 East 2 West 3 Both)",
+    MAX("DataValue") FILTER (WHERE "TestID" = 1) AS 	"Pattern ID",
+	MAX("DataValue") FILTER (WHERE "TestID" = 2) AS 	"Slow Closer mode enable",
+	MAX("DataValue") FILTER (WHERE "TestID" = 3) AS 	"Roller Bar Extended in Degrees",
+	MAX("DataValue") FILTER (WHERE "TestID" = 4) AS 	"Roller Bars Retracted in Degrees",
 	MAX("DataValue") FILTER (WHERE "TestID" = 50) AS 	"Mold Car Number",
-	MAX("DataValue") FILTER (WHERE "TestID" = 51) AS 	"Mold Car Data Valid",
-	MAX("DataValue") FILTER (WHERE "TestID" = 52) AS 	"Drag Flask #",
-	MAX("DataValue") FILTER (WHERE "TestID" = 53) AS 	"Drag Flask Data valid",
+	MAX("DataValue") FILTER (WHERE "TestID" = 398) AS 	"South Cope On Drag Distance",
+	MAX("DataValue") FILTER (WHERE "TestID" = 399) AS 	"North Cope On Drag Distance",
 	MAX("DataValue") FILTER (WHERE "TestID" = 400) AS 	"Maximum calculated mold line speed",
-	MAX("DataValue") FILTER (WHERE "TestID" = 533) AS 	"Pattern ID",
-	MAX("DataValue") FILTER (WHERE "TestID" = 550) AS 	"Inst. Flow",
-	MAX("DataValue") FILTER (WHERE "TestID" = 551) AS 	"Air Pressure",
-	MAX("DataValue") FILTER (WHERE "TestID" = 552) AS 	"Total Flow",
-	MAX("DataValue") FILTER (WHERE "TestID" = 553) AS 	"Air Temperature",
-	MAX("DataValue") FILTER (WHERE "TestID" = 554) AS 	"Dew Point",
-	MAX("DataValue") FILTER (WHERE "TestID" = 555) AS 	"Humidity"
+	MAX("DataValue") FILTER (WHERE "TestID" = 401) AS 	"Waiting for Moldline",
+	MAX("DataValue") FILTER (WHERE "TestID" = 404) AS 	"Waiting for a mold"
     FROM public."Amass_ProcessVariable_CS_Master_36HR"
     WHERE 
     "ProcessID" = 3
@@ -42,18 +39,15 @@ SELECT
     "ProcessPLCLastDateTime",
     "Mold Car Number",
 	SUM("CCL_Is_New_Cycle") OVER (ORDER BY "ProcessPLCLastDateTime") +1 AS "CCL_Cycle_Counter",
-	"Pawls Sel (1 East 2 West 3 Both)",
-	"Mold Car Data Valid",
-	"Drag Flask #",
-	"Drag Flask Data valid",
-	"Maximum calculated mold line speed",
 	"Pattern ID",
-	"Inst. Flow",
-	"Air Pressure",
-	"Total Flow",
-	"Air Temperature",
-	"Dew Point",
-	"Humidity"
+	"Slow Closer mode enable",
+	"Roller Bar Extended in Degrees",
+	"Roller Bars Retracted in Degrees",
+	"South Cope On Drag Distance",
+	"North Cope On Drag Distance",
+	"Maximum calculated mold line speed",
+	"Waiting for Moldline",
+	"Waiting for a mold"
 	--INTO public."pm_CopeCloser"
 FROM CCLCycleFlag
 ORDER BY "ProcessPLCLastDateTime";
