@@ -31,3 +31,34 @@ Select
 	WHERE "ProcessID" = 40 
 	AND ("ProcessPLCLastDateTime" - INTERVAL '3 hours')::date = '2026-11-12'
 	GROUP BY "ProcessPLCLastDateTime"
+
+
+
+SELECT "SpoDay",
+ "ProcessPLCLastDateTime",
+ "Ladle Weight",
+ "Mag Addition",
+ "Silicon Addition",
+ "Cover Steel Addition",
+ "Nodulant Addition",
+ "Moly Addition",
+ "Copper Addition",
+ "Chills Comp. SP",
+ "Carbon Comp. SP",
+ "Asea in use",
+ "MIP job ID",
+ "Splashings Comp. SP",
+ "Manganese Addition",
+ "Ladle Fill Time",
+ "Ladle Color",
+ "Splashings Addition",
+ "Scale Calibrated",
+ "Last_Asea_Spout_Temp",
+ "Rock Test Failed",
+ "Rock Forward Time",
+ "Rock Back Time",
+ "Rock 1 Status",
+ "Rock 2 Status",
+ "Rock Test Completed",
+ "LadleID"
+	FROM public."pm_SpoLadleAddition";

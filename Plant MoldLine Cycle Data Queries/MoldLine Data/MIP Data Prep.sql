@@ -101,7 +101,7 @@ MIPAggregatedData AS (
     MAX("DataValue") FILTER (WHERE "TestID" = 702) AS "Green Fade time",
     MAX("DataValue") FILTER (WHERE "TestID" = 703) AS "Amber Fade time",
     MAX("DataValue") FILTER (WHERE "TestID" = 800) AS "Type of cycle end"
-    FROM public."Amass_ProcessVariable_CS_Master"
+    FROM public."Amass_ProcessVariable_CS_Master_36HR"
     WHERE 
     "ProcessID" = 2
     AND ("ProcessPLCLastDateTime" - INTERVAL '3 hours')::date = '2026-11-12'
@@ -109,7 +109,8 @@ MIPAggregatedData AS (
 ),
 MIPRolloverDetection AS (
     SELECT *,
-        LAG("Mold Car Number") OVER (ORDER BY "ProcessPLCLastDateTime") AS "Prev_Car_Number"
+        LAG("Mold Car Number") OVER (ORDER BY "ProcessPLCLastDateTime") AS "Prev_Car_Number",
+		SUM("New Ladle on the MIP Deck") OVER (ORDER BY "ProcessPLCLastDateTime") +1 AS "LadleID"
     FROM MIPAggregatedData
 ),
 MIPCycleFlag AS (
@@ -226,8 +227,9 @@ SELECT
 	"Red Fade time",
 	"Green Fade time",
 	"Amber Fade time",
-	"Type of cycle end"
-	--INTO public."pm_MIP"
+	"Type of cycle end",
+	"LadleID"
+	INTO public."pm_MIP"
 FROM MIPCycleFlag
 
 ORDER BY "ProcessPLCLastDateTime";
