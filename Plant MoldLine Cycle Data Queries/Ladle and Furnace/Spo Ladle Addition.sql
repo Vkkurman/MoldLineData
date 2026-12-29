@@ -40,9 +40,8 @@ Select
 	MAX("DataValue") FILTER (WHERE "TestID" = 37) AS	"Coke Bump",
 	MAX("DataValue") FILTER (WHERE "TestID" = 38) AS	"Storage Feeder empty time",
 	ROW_NUMBER() OVER (ORDER BY "ProcessPLCLastDateTime") AS "LadleID"
-	
-	FROM public."Amass_ProcessVariable_CS_Master" 
+	--INTO public."pm_SpoLadleAddition"
+	FROM public."Amass_ProcessVariable_CS_Master_36HR" 
 	WHERE "ProcessID" = 50 
 	AND ("ProcessPLCLastDateTime" - INTERVAL '3 hours')::date = '2026-11-12'
 	GROUP BY "ProcessPLCLastDateTime"
-	Order by "ProcessPLCLastDateTime"

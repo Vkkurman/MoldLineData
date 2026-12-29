@@ -191,5 +191,6 @@ Select
 		"Squeeze Pressure Old Transducer",
 		"Using GP3 for Squeeze Pressure",
 		"Maximum Calculated Mold Line Speed"
+		--INTO public."DragMoldMachine"
 		FROM DMMCycleFlag
     	Order by "ProcessPLCLastDateTime"

@@ -15,7 +15,7 @@ WITH SONAggregatedData AS (
 	MAX("DataValue") FILTER (WHERE "TestID" = 553) AS 	"Air Temperature",
 	MAX("DataValue") FILTER (WHERE "TestID" = 554) AS 	"Dew Point",
 	MAX("DataValue") FILTER (WHERE "TestID" = 555) AS 	"Humidity"
-    FROM public."Amass_ProcessVariable_CS_Master"
+    FROM public."Amass_ProcessVariable_CS_Master_36HR"
     WHERE 
     "ProcessID" = 5
     AND ("ProcessPLCLastDateTime" - INTERVAL '3 hours')::date = '2026-11-12'
@@ -54,5 +54,6 @@ SELECT
 	"Air Temperature",
 	"Dew Point",
 	"Humidity"
+	--INTO public."pm_SetOn"
 FROM SONCycleFlag
 ORDER BY "ProcessPLCLastDateTime";

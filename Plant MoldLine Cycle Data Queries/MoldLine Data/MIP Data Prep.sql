@@ -227,7 +227,7 @@ SELECT
 	"Green Fade time",
 	"Amber Fade time",
 	"Type of cycle end"
-	
+	--INTO public."pm_MIP"
 FROM MIPCycleFlag
 
 ORDER BY "ProcessPLCLastDateTime";
